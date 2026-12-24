@@ -5206,6 +5206,9 @@ msgstr "格納庫装甲板"
 msgid "IDS_AC_DUAL_SSC_ST_INCLIN"
 msgstr "スロープ"
 
+msgid "IDS_AC_DUAL_SSC_ST_SIDE"
+msgstr "隔壁"
+
 msgid "IDS_AC_DUAL_SSC_ST_TRANS"
 msgstr "横隔壁"
 
@@ -5235,6 +5238,12 @@ msgstr "格納庫装甲板"
 
 msgid "IDS_AC_SSC_INCLIN"
 msgstr "スロープ"
+
+msgid "IDS_AC_SSC_SGBARBETTE"
+msgstr "副砲塔バーベット装甲"
+
+msgid "IDS_AC_SSC_SGTOP"
+msgstr "副砲塔バーベット装甲"
 
 msgid "IDS_ADD"
 msgstr "追加"
@@ -5732,6 +5741,12 @@ msgstr "空襲"
 msgid "IDS_AIR_SUPPORT_CALL_FIGHTER"
 msgstr "迎撃機が指定の地点に到達するまで待て"
 
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_DIVE"
+msgstr "待機中の爆撃機が指定の区域に到達するまでお待ちください"
+
+msgid "IDS_AIR_SUPPORT_CALL_PATROL_FIGHTER"
+msgstr "待機中の攻撃機が指定の区域に到達するまでお待ちください"
+
 msgid "IDS_AIR_SUPPORT_CALL_SCOUT"
 msgstr "着弾観測機が指定の地点に到達するまで待て"
 
@@ -5741,6 +5756,9 @@ msgstr "煙幕展張機が指定の地点に到達するまで待て"
 msgid "IDS_AIR_SUPPORT_CALL_SPY"
 msgstr "偵察機が指定の地点に到達するまで待て"
 
+msgid "IDS_AIR_SUPPORT_FIGHTERS_AVAILABLE"
+msgstr "迎撃機が使用可能です"
+
 msgid "IDS_AIR_SUPPORT_HE_AVAILABLE"
 msgstr "HE 爆弾による空襲を使用可能"
 
@@ -5749,6 +5767,12 @@ msgstr "利用可能な小隊"
 
 msgid "IDS_AIR_SUPPORT_INFO_PANEL_CHARGE_TIME"
 msgstr "準備時間"
+
+msgid "IDS_AIR_SUPPORT_PATROL_BOMBERS_AVAILABLE"
+msgstr "待機中の爆撃機が使用可能です"
+
+msgid "IDS_AIR_SUPPORT_PATROL_FIGHTERS_AVAILABLE"
+msgstr "待機中の攻撃機が使用可能です"
 
 msgid "IDS_AIR_SUPPORT_SCOUT_AVAILABLE"
 msgstr "随伴着弾観測機が利用可能です"
@@ -6202,8 +6226,26 @@ msgstr "氷結魚雷"
 msgid "IDS_AMMUNITION"
 msgstr "弾薬"
 
-msgid "IDS_AMMUNITION_AIR_SUPPORT"
+msgid "IDS_AMMUNITION_AIR_SUPPORT_DAMAGE"
 msgstr "空襲"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_FIGHTER"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_DIVE"
+msgstr "待機中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_PATROL_FIGHTER"
+msgstr "待機中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SCOUT"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SMOKE"
+msgstr "支援中隊"
+
+msgid "IDS_AMMUNITION_AIR_SUPPORT_SPY"
+msgstr "支援中隊"
 
 msgid "IDS_AMMUNITION_AND_CONSUMABLES"
 msgstr "弾薬 & 消耗品"
@@ -6368,7 +6410,7 @@ msgid "IDS_ARC_EVENT_CHANGE_SIDE_IN_NEXT_SPRINT"
 msgstr "選択したコースは、次のステージ開始まで変更できません"
 
 msgid "IDS_ARC_EVENT_CHOOSE_SIDE_BUTTON"
-msgstr "スタート！"
+msgstr "スタート!"
 
 msgid "IDS_ARC_EVENT_CHOOSE_SIDE_DESCRIPTION"
 msgstr "大会に参加しましょう! 難易度に合ったコースを選び、任務を達成して褒賞を獲得しましょう。"
@@ -6437,7 +6479,7 @@ msgid "IDS_ARC_EVENT_COMMON_STATUS_PRIMETIME_STARTS_IN_SHORT"
 msgstr "開始まで: %(_timeStart)s"
 
 msgid "IDS_ARC_EVENT_CONFIRM_SIDE_CALL_TO_ACTION"
-msgstr "大会に参加しますか？"
+msgstr "大会に参加しますか?"
 
 msgid "IDS_ARC_EVENT_END_DAY_RESTRICTION"
 msgstr ""
@@ -6445,7 +6487,7 @@ msgstr ""
 "(その日の結果を集計した後に支給)"
 
 msgid "IDS_ARC_EVENT_FINAL_FOOTER"
-msgstr "その調子！もうこれ以上速く、高く、強くなるのは無理だ！"
+msgstr "その調子! もうこれ以上速く、高く、強くなるのは無理だ!"
 
 msgid "IDS_ARC_EVENT_FINAL_REWARD"
 msgstr "参加褒賞"
@@ -6469,7 +6511,7 @@ msgid "IDS_ARC_EVENT_INTRO_MODAL_CHOICE_CANCEL"
 msgstr "後で"
 
 msgid "IDS_ARC_EVENT_INTRO_SUBHEADER"
-msgstr "この冬いちばん“雪”な大会に参加しよう！"
+msgstr "この冬いちばん“雪”な大会に参加しよう!"
 
 msgid "IDS_ARC_EVENT_INVITATION_TO_SIDE_0"
 msgstr "Eagles チームがあなたを求めています!"
@@ -7106,6 +7148,9 @@ msgstr "非対称戦"
 
 msgid "IDS_ASYMM_COOP_SPECIAL"
 msgstr "非対称戦"
+
+msgid "IDS_AS_HERANGE_BONUS_CHANGED"
+msgstr "空襲範囲 (HE) が延長されました"
 
 msgid "IDS_ATBA_EFFICIENCY_HIGH"
 msgstr "副砲の有効性が高い"
@@ -8000,7 +8045,7 @@ msgid "IDS_BAJIE"
 msgstr "猪八戒"
 
 msgid "IDS_BALANCER_GO_TO_BATTLE"
-msgstr "戦闘開始！"
+msgstr "戦闘開始!"
 
 msgid "IDS_BALANCER_PLAYERS_CONNECTING"
 msgstr "プレイヤー接続中"
@@ -8877,21 +8922,6 @@ msgstr "戦闘結果"
 msgid "IDS_BATTLE_RESULTS_NOTIFICATION_TEXT_FOR_SPECTATORS"
 msgstr "観戦 (オブザーバー) した戦闘の結果"
 
-msgid "IDS_BATTLE_RESULT_BLOCK_HEADER_HW2020"
-msgstr "あなたのスコア"
-
-msgid "IDS_BATTLE_RESULT_DESCRIPTION_HW2020"
-msgstr "あなたの戦闘は終了しました。港に移動して新しい戦闘にすぐに参加でき、現在選択中の艦艇はアンロックされます。"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_BAD"
-msgstr "健闘しました!"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_MATCH"
-msgstr "お見事です!"
-
-msgid "IDS_BATTLE_RESULT_HW2020_HEADER_PORTAL"
-msgstr "お見事です!"
-
 msgid "IDS_BATTLE_ROYALE"
 msgstr "過酷戦"
 
@@ -8951,6 +8981,9 @@ msgstr "爆弾至近弾"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_MAIN_SQUAD"
 msgstr "航空機"
+
+msgid "IDS_BATTLE_STATS_AIRPLANES_PATROL_AIRSUP"
+msgstr "哨戒航空機"
 
 msgid "IDS_BATTLE_STATS_AIRPLANES_TORPEDOES_HITS"
 msgstr "魚雷命中"
@@ -9771,18 +9804,6 @@ msgstr "攻撃時間"
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_OP_02_02_MAIN_TASK_PART_2"
 msgstr "飛行場を防衛せよ"
 
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL"
-msgstr "ポータル開通まで:"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PORTAL_ON"
-msgstr "ポータル開通中"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA"
-msgstr "オクタゴンへの転送に備えよ!"
-
-msgid "IDS_BATTLE_TASK_TEXT_HEADER_PREPARE_TO_ARENA_SPECTATOR"
-msgstr "残存艦艇はオクタゴンへと転送される"
-
 msgid "IDS_BATTLE_TASK_TEXT_HEADER_WAY01_START"
 msgstr "船団 Alpha の到着"
 
@@ -10236,7 +10257,7 @@ msgid "IDS_BELT"
 msgstr "装甲帯"
 
 msgid "IDS_BEST_PLAYER_STAT"
-msgstr "SVP"
+msgstr "MVP"
 
 msgid "IDS_BEST_RANK"
 msgstr "最高ランク"
@@ -10261,6 +10282,171 @@ msgstr "燃料"
 
 msgid "IDS_BETA_MISSILE_HEIGHT_INDICATOR"
 msgstr "高さ"
+
+msgid "IDS_BETTING_BATTLES_LEFT_COLON"
+msgstr "チャレンジの残り戦闘数:"
+
+msgid "IDS_BETTING_BATTLES_PER_TRY_COLON"
+msgstr "チャレンジの戦闘数: %(_amount)s"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE"
+msgstr "チャレンジを承諾"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_MAX_BET_LIMIT"
+msgstr "チャレンジの受諾数が上限に達しています。"
+
+msgid "IDS_BETTING_BUTTON_ACTIVATE_WARNING_SAME_BET"
+msgstr "同じチャレンジを重複して受諾することはできません。"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE"
+msgstr "購入"
+
+msgid "IDS_BETTING_BUTTON_PURCHASE_DEFICIT"
+msgstr "不足"
+
+msgid "IDS_BETTING_COMMON_TITLE"
+msgstr "チャレンジ"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_DESCRIPTION"
+msgstr "戦闘任務画面でチャレンジを承諾し、条件を達成して褒賞を獲得しましょう。"
+
+msgid "IDS_BETTING_CONDITIONS_TOOLTIP_HEADER"
+msgstr "使用方法"
+
+msgid "IDS_BETTING_DEACTIVATE_DESCRIPTION"
+msgstr ""
+"このチャレンジは既に開始しているため、失われます。\n"
+"チャレンジを終了しますか?"
+
+msgid "IDS_BETTING_DESCRIPTION_TEXT"
+msgstr ""
+"チャレンジの条件を達成すると、表示された褒賞を獲得できます。\n"
+"受諾したチャレンジはアイテムから自動的に消費されます。"
+
+msgid "IDS_BETTING_DESCRIPTION_TITLE"
+msgstr "チャレンジを承諾"
+
+msgid "IDS_BETTING_EMPTY_SLOT_FOR_TASK"
+msgstr "受諾済みのチャレンジなし"
+
+msgid "IDS_BETTING_IN_STOCK"
+msgstr "在庫あり: %(_amount)s"
+
+msgid "IDS_BETTING_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "チャレンジ条件"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE"
+msgstr "選択した艦艇ではこの戦闘タイプで達成できません"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_BATTLE_TYPE"
+msgstr "この戦闘タイプでは達成できません"
+
+msgid "IDS_BETTING_POSTBATTLE_NOT_APPLICABLE_SHIP"
+msgstr "選択した艦艇では達成できません"
+
+msgid "IDS_BETTING_RARITY_COMMON"
+msgstr "標準"
+
+msgid "IDS_BETTING_RARITY_COMMON_TITLE_FULL"
+msgstr "標準チャレンジ"
+
+msgid "IDS_BETTING_RARITY_ELITE"
+msgstr "精鋭"
+
+msgid "IDS_BETTING_RARITY_ELITE_TITLE_FULL"
+msgstr "精鋭チャレンジ"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY"
+msgstr "伝説"
+
+msgid "IDS_BETTING_RARITY_LEGENDARY_TITLE_FULL"
+msgstr "伝説チャレンジ"
+
+msgid "IDS_BETTING_RARITY_RARE"
+msgstr "希少"
+
+msgid "IDS_BETTING_RARITY_RARE_TITLE_FULL"
+msgstr "希少チャレンジ"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON"
+msgstr "特別"
+
+msgid "IDS_BETTING_RARITY_UNCOMMON_TITLE_FULL"
+msgstr "特別チャレンジ"
+
+msgid "IDS_BETTING_REWARDS_LIST_TITLE"
+msgstr "達成褒賞:"
+
+msgid "IDS_BETTING_REWARDS_TOOLTIP_HEADER"
+msgstr "チャレンジ達成の褒賞"
+
+msgid "IDS_BETTING_RULES_BUTTON"
+msgstr "ルール"
+
+msgid "IDS_BETTING_SKIP_DESCRIPTION"
+msgstr ""
+"現在のチャレンジ進行状況はリセットされます。\n"
+"試行を終了しますか?"
+
+msgid "IDS_BETTING_TASK_EXPLAIN_TOOLTIP"
+msgstr "受けるチャレンジを選択してください。チャレンジはレアリティ、達成条件、褒賞内容が異なります。複数のチャレンジを同時に受けることができます。"
+
+msgid "IDS_BETTING_TASK_IN_PROGRESS"
+msgstr "進行中"
+
+msgid "IDS_BETTING_TRIES"
+msgstr "試行回数: %(_amount)s"
+
+msgid "IDS_BETTING_TRIES_BUTTON_PAUSE"
+msgstr "一時停止"
+
+msgid "IDS_BETTING_TRIES_BUTTON_RESUME"
+msgstr "再開"
+
+msgid "IDS_BETTING_TRIES_BUTTON_SKIP"
+msgstr "試行を終了"
+
+msgid "IDS_BETTING_TRIES_LEFT_COLON"
+msgstr "試行:"
+
+msgid "IDS_BETTING_TRIES_STATUS_PAUSE"
+msgstr "一時停止中"
+
+msgid "IDS_BETTING_TRIES_STATUS_UNAVAILABLE"
+msgstr "この戦闘では達成できません"
+
+msgid "IDS_BETTING_TRY_FINISHED"
+msgstr "試行が終了しました"
+
+msgid "IDS_BETTING_TYPE_PCOJ001_WINSTREAK_COMMON"
+msgstr "勝利 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ002_WINSTREAK_COMMON2"
+msgstr "勝利 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ003_SHIPSDESTROYED_COMMON"
+msgstr "破壊数 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ004_SHIPSDESTROYED_COMMON2"
+msgstr "破壊数 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ005_BASEXP_UNCOMMON"
+msgstr "基本 EXP I"
+
+msgid "IDS_BETTING_TYPE_PCOJ006_BASEXP_UNCOMMON2"
+msgstr "基本 EXP II"
+
+msgid "IDS_BETTING_TYPE_PCOJ007_ACHIEVEMENTS_UNCOMMON"
+msgstr "実績 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ008_ACHIEVEMENTS_UNCOMMON2"
+msgstr "実績 II"
+
+msgid "IDS_BETTING_TYPE_PCOJ009_TEAMPOSITION_RARE"
+msgstr "順位 I"
+
+msgid "IDS_BETTING_TYPE_PCOJ010_TEAMPOSITION_RARE2"
+msgstr "順位 II"
 
 msgid "IDS_BIP_SESSION_PREMIUM_EVENT_START"
 msgstr "プレミアムセッション開始"
@@ -10295,10 +10481,16 @@ msgstr "爆撃機"
 msgid "IDS_BOMBER_AIRSUP"
 msgstr "空襲: 爆撃機"
 
+msgid "IDS_BOMBER_PATROL_AIRSUP"
+msgstr "哨戒爆撃機"
+
 msgid "IDS_BOMBS"
 msgstr "爆弾"
 
 msgid "IDS_BOMBS_AIRSUP"
+msgstr "爆弾"
+
+msgid "IDS_BOMBS_PATROL_AIRSUP"
 msgstr "爆弾"
 
 msgid "IDS_BOMBS_RELEASED"
@@ -10835,6 +11027,9 @@ msgstr "終了: %(date)s"
 msgid "IDS_CAMPAIGN"
 msgstr "キャンペーン"
 
+msgid "IDS_CAMPAIGNS_TASKS"
+msgstr "キャンペーン"
+
 msgid "IDS_CAMPAIGNS_TITLE"
 msgstr "キャンペーン"
 
@@ -11228,6 +11423,9 @@ msgstr "航空機による命中数と与ダメージ"
 msgid "IDS_CAUSED_AIRPLANES_HINT_AIRSUP"
 msgstr "爆弾の命中数と与ダメージ"
 
+msgid "IDS_CAUSED_AIRPLANES_HINT_PATROL_AIRSUP"
+msgstr "哨戒飛行中隊の命中数と与ダメージ"
+
 msgid "IDS_CAUSED_AMMO_AP_HINT"
 msgstr "AP 弾の命中弾数と与ダメージ"
 
@@ -11259,6 +11457,9 @@ msgid "IDS_CAUSED_BOMBS_AIRSUP_HINT"
 msgstr "爆弾の命中数と与ダメージ"
 
 msgid "IDS_CAUSED_BOMBS_HINT"
+msgstr "爆弾の命中数と与ダメージ"
+
+msgid "IDS_CAUSED_BOMBS_PATROL_AIRSUP_HINT"
 msgstr "爆弾の命中数と与ダメージ"
 
 msgid "IDS_CAUSED_BOMBS_RELEASED_HINT"
@@ -11337,6 +11538,9 @@ msgid "IDS_CAUSED_ROCKETS_AIRSUP_HINT"
 msgstr "ロケット弾の命中弾数と与ダメージ"
 
 msgid "IDS_CAUSED_ROCKETS_HINT"
+msgstr "ロケット弾の命中弾数と与ダメージ"
+
+msgid "IDS_CAUSED_ROCKETS_PATROL_AIRSUP_HINT"
 msgstr "ロケット弾の命中弾数と与ダメージ"
 
 msgid "IDS_CAUSED_ROCKETS_RELEASED_HINT"
@@ -12518,9 +12722,6 @@ msgstr "チームバトル"
 
 msgid "IDS_CMD_GAME_MENU_HOTKEY"
 msgstr "Esc キーでメインメニューを開く"
-
-msgid "IDS_CMD_HIDE_OR_SHOW_BATTLE_RESULTS_HW2020"
-msgstr "非表示 / 表示"
 
 msgid "IDS_CMD_QUICK_AYE_AYE_MESSAGE"
 msgstr "了解!"
@@ -14612,7 +14813,7 @@ msgid "IDS_CONSUME_FIGHTER"
 msgstr "戦闘機"
 
 msgid "IDS_CONSUME_FIGHTERS"
-msgstr "戦闘機"
+msgstr "戦闘機と迎撃機"
 
 msgid "IDS_CONSUME_SCOUT"
 msgstr "着弾観測機"
@@ -22202,31 +22403,28 @@ msgid "IDS_CURRENCY_EVENTUM_2_STATUS"
 msgstr "イベント「魔法の新年」の暫定リソース。アップデート 27.2 のリリースに伴い、補償なしで削除されます。"
 
 msgid "IDS_CURRENCY_EVENTUM_3"
-msgstr "サイバートークン"
+msgstr "ヨーロッパ・トークン"
 
 msgid "IDS_CURRENCY_EVENTUM_3_GET_DESCRIPTION"
-msgstr "アップデート26.11において、武器庫のセットから期間限定で。"
+msgstr "戦闘任務の達成および武器庫のセットで入手できます。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_SPEND_DESCRIPTION"
-msgstr ""
-"プレミアムコンテナ「サイバーチェスト」とXティア戦艦「サイバースラヴァ」の永久迷彩「グラード・キテジ」付き連続セット、艦長サイバースラヴァとミロスラヴァ、その他のアイテムを期間限定でアップデート26.11にて"
+msgstr "武器庫のアイテムに使用します。"
 
 msgid "IDS_CURRENCY_EVENTUM_3_STATUS"
-msgstr "イベント「サイバースラヴ」の暫定リソース。26.12アップデートのリリースに伴い、補償なしで消滅します。"
+msgstr "暫定リソース"
 
 msgid "IDS_CURRENCY_EVENTUM_4"
-msgstr "古ルーシのジェトン"
+msgstr "紅包"
 
 msgid "IDS_CURRENCY_EVENTUM_4_GET_DESCRIPTION"
-msgstr "26.10の更新終了まで、限られた時間内での戦闘任務の遂行と武器庫のセットに対して"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_SPEND_DESCRIPTION"
-msgstr ""
-"Tier "
-"VIII新巡洋艦「クニャギニャ・オリガ」の永久迷彩「クニャジェスカヤ・ラディヤ」と旗を含むセット、コンテナ「スンドゥク」、その他のアイテムが期間限定でアップデート26.10に登場。"
+msgstr " "
 
 msgid "IDS_CURRENCY_EVENTUM_4_STATUS"
-msgstr "暫定リソース。アップデート26.11のリリースに伴い、トークンは補償なしで削除されます。"
+msgstr "暫定リソース。アップデート 27.4 のリリースに伴い、紅包は補償なしで削除されます。"
 
 msgid "IDS_CURRENCY_EVENTUM_5"
 msgstr "地図の断片"
@@ -22474,9 +22672,6 @@ msgstr "艦艇発注書を購入"
 
 msgid "IDS_CURRENCY_SHIPCOIN_SPEND_DESCRIPTION"
 msgstr "任意の研究可能な対応する Tier の艦艇を「技術ツリー」で入手するために使用できます。"
-
-msgid "IDS_CURRENCY_SHIPCOMPONENT"
-msgstr "設計図∣%(_shipName)s"
 
 msgid "IDS_CURRENCY_SHIPCOMPONENT_GET_DESCRIPTION"
 msgstr "イベントへの参加、および資材との交換で。"
@@ -23124,11 +23319,20 @@ msgstr "ミーニンとポジャルスキー"
 msgid "IDS_DECAL_PCED055_NAME"
 msgstr "貴重なウソ"
 
+msgid "IDS_DECAL_PCED056_NAME"
+msgstr "火羊の年"
+
+msgid "IDS_DECAL_PCED057_NAME"
+msgstr "ストールシェン湖の怪物"
+
 msgid "IDS_DECAL_PCED058_NAME"
 msgstr "犯罪現場"
 
 msgid "IDS_DECAL_PCED059_NAME"
 msgstr "正義の手"
+
+msgid "IDS_DECAL_PCED060_NAME"
+msgstr "トロール"
 
 msgid "IDS_DECAL_PCED065_NAME"
 msgstr "ウソ"
@@ -24168,15 +24372,6 @@ msgstr "一時的に利用できません"
 msgid "IDS_DIGEST_CARD_MOCK_SUBHEADER"
 msgstr "後でもう一度お試しください"
 
-msgid "IDS_DIPLOMACY_ACCEPT_INVITE"
-msgstr "分艦隊に参加"
-
-msgid "IDS_DIPLOMACY_CANCEL_INVITE"
-msgstr "取り消す"
-
-msgid "IDS_DIPLOMACY_DECLINE_INVITE"
-msgstr "拒否"
-
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_1"
 msgstr "送信したメッセージへの返信をお待ちください"
 
@@ -24216,20 +24411,8 @@ msgstr "プレイヤーが申請を拒否しました"
 msgid "IDS_DIPLOMACY_FEEDBACK_REJECTED_MESSAGE_9"
 msgstr "あなたはこの分艦隊の唯一のプレイヤーです"
 
-msgid "IDS_DIPLOMACY_INVITE"
-msgstr "分艦隊に招待"
-
-msgid "IDS_DIPLOMACY_LEAVE"
-msgstr "分艦隊から脱退"
-
-msgid "IDS_DIPLOMACY_LOG_AWAIT_ANSWER"
-msgstr "%(playerName)s さんからの返信を待っています。"
-
 msgid "IDS_DIPLOMACY_LOG_INVITE_ACCEPTED"
 msgstr "さんが分艦隊に参加"
-
-msgid "IDS_DIPLOMACY_LOG_REQUEST_AWAITS"
-msgstr "%(playerName)s さんがあなたを分艦隊に招待しました。"
 
 msgid "IDS_DIPLOMACY_LOG_TEAM_MEMBER_QUIT"
 msgstr "さんが分艦隊から脱退"
@@ -24488,16 +24671,27 @@ msgstr "港"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE"
 msgstr ""
-"<p>指定された海域に対し、爆雷による爆撃を実施する。</p><p "
-"class=\"p_spacing\"></p><p>爆雷は水中で一定時間滞留し、潜水艦やその他の目標の近くで爆発する。火災や浸水を発生させ、モジュールを機能停止させる可能性があります。特にソナーを機能停止にさせる確率が高いです。魚雷や機雷を破壊し、水上目標に対してもわずかなダメージを与える。</p>"
+"<p>マークしたエリアに爆雷による爆撃を行います。</p><p class=\"p_spacing\"> "
+"</p><p>爆雷は水中に滞留し、潜水艦やその他の目標の近くで爆発します。敵にダメージを与え、魚雷や機雷を破壊します。ソナーやその他のモジュールを無力化することがあります。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DEPTHCHARGE_AUTO"
 msgstr ""
 "<p>敵潜水艦がその位置を晒した際、その推定位置に対し爆雷による空爆を行います。</p><p "
 "class=\"p_spacing\"></p><p>爆雷は水中で一定時間維持され、潜水艦やその他の目標の近くで爆発します。火災や浸水を発生させ、モジュールを機能停止させる可能性があります。特にソナーを機能停止にさせる確率が高いです。魚雷や機雷を破壊し、水上目標に対してもわずかなダメージを与えます。</p>"
 
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr ""
+"<p>選択したエリアの敵艦艇を通常爆弾の連続投下で自動的に攻撃します。</p><p class=\"p_spacing\"> "
+"</p><p>敵の艦艇は発見しません。</p>"
+
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_FIGHTER"
-msgstr "選択したエリア内の敵機を自動的に攻撃します。"
+msgstr ""
+"<p>選択したエリア内の敵機を自動的に攻撃します。</p><p class=\"p_spacing\"> </p><p>敵の艦艇は発見しません。</p>"
+
+msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr ""
+"<p>選択したエリア内の敵艦艇をロケット榴弾で自動的に攻撃します。</p><p class=\"p_spacing\"> "
+"</p><p>敵の艦艇は発見しません。</p>"
 
 msgid "IDS_DOCK_AMMO_DESCRIPTION_AIRSUPPORT_HE"
 msgstr ""
@@ -24855,8 +25049,14 @@ msgstr ""
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DEPTHCHARGE"
 msgstr "爆雷 (DC)"
 
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_DIVE_PATROL_DIVE_HE"
+msgstr "哨戒爆撃機 (HE)"
+
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_FIGHTER"
 msgstr "迎撃機"
+
+msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_FIGHTER_PATROL_FIGHTER_HE"
+msgstr "哨戒攻撃機 (HE)"
 
 msgid "IDS_DOCK_AMMO_TITLE_AIRSUPPORT_HE"
 msgstr "通常爆弾 (HE)"
@@ -25087,7 +25287,7 @@ msgid "IDS_DOCK_BANNER_CASUAL_CVC"
 msgstr "海戦"
 
 msgid "IDS_DOCK_BANNER_DIGEST"
-msgstr "おかえりなさい!"
+msgstr "ダイジェスト"
 
 msgid "IDS_DOCK_BANNER_KEY_TARGET"
 msgstr "バウンティ"
@@ -32335,8 +32535,41 @@ msgstr "精鋭艦長 EXP は、他の艦長に分配することも、フリー 
 msgid "IDS_EMAIL"
 msgstr "メールアドレス:"
 
+msgid "IDS_EMOJIPACK_SET_TITLE"
+msgstr "セット内容:"
+
+msgid "IDS_EMOJIPACK_SUBTYPE"
+msgstr "リアクションセット"
+
+msgid "IDS_EMOJIS_ALL_UNSELECT"
+msgstr "リセット"
+
 msgid "IDS_EMOJI_COMPLAIN"
 msgstr "通報"
+
+msgid "IDS_EMOJI_EXIT_WITHOUT_SAVING"
+msgstr "変更を保存せずに続行しますか?"
+
+msgid "IDS_EMOJI_PACK_SELECT"
+msgstr "お気に入りに追加"
+
+msgid "IDS_EMOJI_PCOP001_DESCRIPTION"
+msgstr "戦闘中のあらゆる場面に対応できる汎用リアクションセットです。"
+
+msgid "IDS_EMOJI_PCOP001_NAME"
+msgstr "標準"
+
+msgid "IDS_EMOJI_PCOP002_DESCRIPTION"
+msgstr "春節の祝祭にちなんだセット。"
+
+msgid "IDS_EMOJI_PCOP002_NAME"
+msgstr "春節"
+
+msgid "IDS_EMOJI_PCOP003_DESCRIPTION"
+msgstr "祝祭の雰囲気から生まれたクラシックなリアクションセットです。"
+
+msgid "IDS_EMOJI_PCOP003_NAME"
+msgstr "新年"
 
 msgid "IDS_EMOJI_REACTIONS"
 msgstr "絵文字"
@@ -32344,44 +32577,161 @@ msgstr "絵文字"
 msgid "IDS_EMOJI_REPLAY_PLAYING"
 msgstr "記録には絵文字リアクションを送信できません。"
 
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM"
+msgstr "リアクション"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_DESCRIPTION"
+msgstr "戦闘中に他のプレイヤーへ送信できるすべてのリアクションです。"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_HEADER"
+msgstr "リアクション"
+
+msgid "IDS_EMOJI_SELECTOR_INFOTIP_ITEM_TOOLTIP_MOUSE_INSTRUCTION"
+msgstr "「リアクション」画面へ"
+
 msgid "IDS_EMOJI_TIMEOUT"
 msgstr "リアクションの送信期限が過ぎました"
+
+msgid "IDS_EMOJI_TOOLTIP_CATEGORY"
+msgstr "リアクション"
+
+msgid "IDS_EMOJI_TOOLTIP_DEFAULT_SELECT_STATUS"
+msgstr "標準セットに含まれています"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_AFK"
 msgstr "AFK(戦闘放棄)"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_ANCHOR"
-msgstr " "
+msgstr "錨"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CLOWN"
-msgstr " "
+msgstr "ピエロ"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_CRAYFISH"
-msgstr " "
+msgstr "ザリガニ"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FIRE"
-msgstr " "
+msgstr "火"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FISHBONE"
-msgstr " "
+msgstr "魚の骨"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_FLAG"
 msgstr "スポーツマンシップに反する"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_HANDSHAKE"
-msgstr " "
+msgstr "握手"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIFEBUOY"
-msgstr " "
+msgstr "救命ブイ"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_LIKE"
-msgstr " "
+msgstr "いいね"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_RESPECT"
-msgstr " "
+msgstr "尊敬"
 
 msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP001_TOXIC"
 msgstr "侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DOG"
+msgstr "犬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_DRAGON"
+msgstr "龍"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_GOAT"
+msgstr "山羊"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_HORSE"
+msgstr "馬"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_MONKEY"
+msgstr "猿"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_OX"
+msgstr "雄牛"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_PIG"
+msgstr "猪"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RABBIT"
+msgstr "兎"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_RAT"
+msgstr "鼠"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_ROOSTER"
+msgstr "雄鶏"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_SNAKE"
+msgstr "蛇"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP002_TIGER"
+msgstr "虎"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_AFK"
+msgstr "無操作/AFK"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_ANCHOR"
+msgstr "錨"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CLOWN"
+msgstr "ピエロ"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_CRAYFISH"
+msgstr "ザリガニ"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FIRE"
+msgstr "炎"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FISHBONE"
+msgstr "魚の骨"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_FLAG"
+msgstr "スポーツマンシップに反する"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_HANDSHAKE"
+msgstr "握手"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIFEBUOY"
+msgstr "救命ブイ"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_LIKE"
+msgstr "いいね"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_RESPECT"
+msgstr "敬意"
+
+msgid "IDS_EMOJI_TOOLTIP_HINT_PCOP003_TOXIC"
+msgstr "侮辱"
+
+msgid "IDS_EMOJI_TOOLTIP_PACK_SELECT"
+msgstr "セット内のリアクションはすべてお気に入りに追加済みです"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT"
+msgstr "お気に入りに追加"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECTED_STATUS"
+msgstr "追加済み"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_PACK"
+msgstr "お気に入りのリアクションをすべてこのセットのリアクションに置き換える"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_RANDOM"
+msgstr "ランダムなリアクションでセットを編成"
+
+msgid "IDS_EMOJI_TOOLTIP_SELECT_WHEN_LIMIT"
+msgstr "リアクションの追加数が上限に達しました"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT"
+msgstr "お気に入りから削除"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_ALL"
+msgstr "現在のリアクションセットをリセット"
+
+msgid "IDS_EMOJI_TOOLTIP_UNSELECT_LOCK"
+msgstr "セットには少なくとも 1 つのリアクションが必要です。"
 
 msgid "IDS_EMPTY_LOGIN"
 msgstr "メールアドレスを用いてログインしてください。"
@@ -33819,9 +34169,6 @@ msgstr "所属チームの勝利に対する褒賞"
 
 msgid "IDS_EVENT_PAST_PERIOD_WINNERS"
 msgstr "前日の勝者"
-
-msgid "IDS_EVENT_PORTAL_TEAM"
-msgstr "チーム:"
 
 msgid "IDS_EVENT_PROMO_CHOICE_CANCEL"
 msgstr "スキップ"
@@ -35768,7 +36115,7 @@ msgid "IDS_FIGHTER"
 msgstr "攻撃機"
 
 msgid "IDS_FIGHTER_AIRSUP"
-msgstr "空襲: 戦闘機"
+msgstr "航空隊。迎撃機"
 
 msgid "IDS_FIGHTER_ALT"
 msgstr "戦術攻撃機"
@@ -35778,6 +36125,9 @@ msgstr "(AP) 攻撃機"
 
 msgid "IDS_FIGHTER_HE"
 msgstr "(HE) 攻撃機"
+
+msgid "IDS_FIGHTER_PATROL_AIRSUP"
+msgstr "哨戒攻撃機"
 
 msgid "IDS_FILL"
 msgstr "埋める"
@@ -37076,6 +37426,12 @@ msgstr "Glühschwanz"
 msgid "IDS_GMAPDAMAGE_COEFF_CHANGED"
 msgstr "主砲 AP 弾のダメージが向上した"
 
+msgid "IDS_GMDAMAGE_COEFF_CHANGED"
+msgstr "主砲弾のダメージが増加"
+
+msgid "IDS_GMDRUM_SHOT_DELAY_CHANGED"
+msgstr "連続斉射のリロード時間と斉射間隔が短縮"
+
 msgid "IDS_GMIDEAL_RADIUS_CHANGED"
 msgstr "主砲弾の最大散布界が減少しました"
 
@@ -38024,7 +38380,7 @@ msgid "IDS_GUIDING_TIP_326_HEADER"
 msgstr "効率的なゲームプレイの原則"
 
 msgid "IDS_GUIDING_TIP_327_DESC"
-msgstr "ゲームに関する便利な情報が掲載されたセクションがメインメニューで見つかるようになりました。"
+msgstr "ゲームに関する役立つ情報のセクションが、メインメニューで見つけられるようになりました。"
 
 msgid "IDS_GUIDING_TIP_327_HEADER"
 msgstr "「遊び方」セクションが移動されました"
@@ -38802,6 +39158,21 @@ msgstr "Hank Bailey"
 msgid "IDS_HANNOVER_CAP"
 msgstr "Walter Wittenberg"
 
+msgid "IDS_HARALD_LEGEND"
+msgstr "Harald Hardråde"
+
+msgid "IDS_HARALD_LEGEND_DESC"
+msgstr ""
+"<p>ハーラル3世「苛烈王」（1015–1066）は、ノルウェーの王であり、名将であり、スカルド詩人でもあった。オスロの創設者として知られる。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>15歳のとき、兄の聖王オーラヴとともにスティクレスタッドの戦いでノルウェー王位を懸けて戦った。敗れて負傷したハーラルは国を逃れ、キエフ大公ヤロスラフ賢公の宮廷に身を寄せた。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1030年代から1040年代にかけて、のちの名将ハーラルは、ビザンツ皇帝に仕える精鋭の傭兵部隊ヴァラング親衛隊に所属し、小アジア、シチリア、ブルガリアでの遠征や戦闘に参加した。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1040年代、ハーラルはヤロスラフ賢公の娘エリザヴェータと結婚してノルウェーへ帰国。甥の善王マグヌスと共同で統治する立場に就き、マグヌスが没した後は単独の王となった。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1066年、ハーラル王はイングランドの征服を試みた。しかしノルウェー軍はスタンフォード・ブリッジの戦いで完敗し、ハーラル自らも矢に倒れて命を落とした。</p>"
+
 msgid "IDS_HARD_LEVEL_BOT_STATUS"
 msgstr "Bot、高レベル AI"
 
@@ -39075,6 +39446,12 @@ msgstr "燃料システム損傷"
 
 msgid "IDS_HELP_ON_OFF_AD_AND_HE"
 msgstr "副砲・対空兵装の有効化/無効化"
+
+msgid "IDS_HELP_PATROL_DIVE_HE"
+msgstr "哨戒爆撃機 (HE)"
+
+msgid "IDS_HELP_PATROL_FIGHTER_HE"
+msgstr "哨戒攻撃機 (HE)"
 
 msgid "IDS_HELP_PECULIARITIES_AIRCARRIER_1"
 msgstr "航空機"
@@ -39708,7 +40085,7 @@ msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_DISABLE"
 msgstr "グループの艦艇をリセット"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_GROUP_NOT_AVAILABLE"
-msgstr "このグループに艦艇を追加していません"
+msgstr "このグループの艦艇は利用できません"
 
 msgid "IDS_HINT_CHECKBOX_FILTER_LEVEL"
 msgstr "Tier %(level)s の艦艇を表示"
@@ -40086,9 +40463,6 @@ msgstr "チャンネル参加"
 
 msgid "IDS_HINT_LEFT_CLICK_FOR_FURTHER_INFO"
 msgstr "詳細情報を確認"
-
-msgid "IDS_HINT_LEFT_CLICK_FOR_SELECT_EVENT_TYPE"
-msgstr "戦闘タイプ選択"
 
 msgid "IDS_HINT_LEFT_CLICK_TO_GET_DETAILED_SHIP_INFO"
 msgstr "艦の詳細情報を表示"
@@ -41296,6 +41670,15 @@ msgstr "無効"
 
 msgid "IDS_IS_TURNED_ON"
 msgstr "有効"
+
+msgid "IDS_IS_WRONG_BATTLE_TYPE"
+msgstr "この戦闘タイプでは実行できません"
+
+msgid "IDS_IS_WRONG_SHIP"
+msgstr "選択した艦艇では実行できません"
+
+msgid "IDS_IS_WRONG_SHIP_AND_BATTLE_TYPE"
+msgstr "選択した艦艇ではこの戦闘タイプで実行できません"
 
 msgid "IDS_ITALY"
 msgstr "イタリア"
@@ -45657,7 +46040,7 @@ msgstr "冬のリレー"
 
 msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_PARAGRAPH_1_TEXT_1"
 msgstr ""
-"年末年始の休暇は、楽しい出会いとアクティブなひととき。そりを用意し、スキーにワックスを塗り、スケート靴を研いだら——さあ、スタートラインへ。あなたの敏捷さと勝利への意志を試そう！"
+"年末年始の休暇は、楽しい出会いとアクティブなひととき。そりを用意し、スキーにワックスを塗り、スケート靴を研いだら——さあ、スタートラインへ。あなたの敏捷さと勝利への意志を試そう!"
 
 msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_PARAGRAPH_2_TEXT_1"
 msgstr ""
@@ -45667,10 +46050,11 @@ msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_PARAGRAPH_2_TEXT_2"
 msgstr "コースを選んでチャレンジをクリアし、報酬を獲得しよう。難易度が高いほど、手に入る賞品は豪華になる。"
 
 msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_PARAGRAPH_3_TEXT_1"
-msgstr "競技は4ステージ制で、各ステージの開始前に新しいコースを選べます。さまざまな条件下で腕を試し、表彰台に上がって報酬をたくさん手に入れよう！"
+msgstr ""
+"競技は 4 ステージ制で、各ステージの開始前に新しいコースを選べます。さまざまな条件下で腕を試し、表彰台に上がって報酬をたくさん手に入れよう!"
 
 msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_PARAGRAPH_3_TEXT_2"
-msgstr "準備はいいか？ならば、全員スタートだ！"
+msgstr "準備はいいか? ならば、全員スタートだ!"
 
 msgid "IDS_MODAL_WINDOW_ARC_EVENT_LORE_SUBHEADER_1"
 msgstr "スタートラインに立とう"
@@ -45718,6 +46102,27 @@ msgstr "戦闘タイプのルール"
 
 msgid "IDS_MODAL_WINDOW_BATTLE_RULES_HEADER"
 msgstr "特徴"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_HEADER"
+msgstr "ルール"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_HEADER"
+msgstr "挑戦の条件"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_1"
+msgstr "挑戦の条件は、引き受ける前に確認できます。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_1_TEXT_2"
+msgstr "挑戦の条件をすべて達成すると、褒賞を獲得できます。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_HEADER"
+msgstr "試行回数"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_1"
+msgstr "挑戦には複数回の試行があります。異なる試行で得た進行度は合算されません。開始した試行はいつでも終了できます。"
+
+msgid "IDS_MODAL_WINDOW_BETTING_RULES_PARAGRAPH_2_TEXT_2"
+msgstr "挑戦は一時停止できます。挑戦を再開するには、「再開」ボタンを押してください。"
 
 msgid "IDS_MODAL_WINDOW_BRAWLBATTLE_RULES_HEADER"
 msgstr "アーケード戦・決闘"
@@ -45931,6 +46336,18 @@ msgstr "全て解除"
 
 msgid "IDS_MODAL_WINDOW_ECONOMIC_BOOSTS_UNAVAILABLE_FOR_THAT_SHIP"
 msgstr "エコノミーボーナスはこの艦艇では利用不可"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_HEADER"
+msgstr "リアクション"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1"
+msgstr "お気に入り"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_DESCRIPTION"
+msgstr "戦闘中に他のプレイヤーへ送信できるリアクションのセットです。"
+
+msgid "IDS_MODAL_WINDOW_EMOJI_SELECTOR_SECTION_1_SUBTEXT"
+msgstr "リアクションは戦闘中に消費されません。"
 
 msgid "IDS_MODAL_WINDOW_ESCAPE_TO_PORTAL_RESULTS_TITLE"
 msgstr "強襲結果"
@@ -47013,9 +47430,6 @@ msgstr "お見事です!"
 
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_EVALUATION_TITLE_7"
 msgstr "あなたの艦は撃沈されました。"
-
-msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_REWARD_TITLE"
-msgstr "戦闘後のあなたの褒賞:"
 
 msgid "IDS_MODAL_WINDOW_POSTBATTLE_KEY_BATTLE_RESULTS_TITLE"
 msgstr "あなたのスコア"
@@ -48137,7 +48551,7 @@ msgid "IDS_MVP_NOMINATION"
 msgstr "最佳勝者"
 
 msgid "IDS_MVP_NOMINATION_DESC"
-msgstr "自分のチームで最も多くの基本EＸＰを稼いだ"
+msgstr "自分のチームで最も多くの基本 EXP を稼いだ"
 
 msgid "IDS_MW_OPENER_BATTLEUI_CROSSHAIR"
 msgstr "形状"
@@ -48733,6 +49147,13 @@ msgid "IDS_NAVAL_FLAG_NETHERLANDS_DESCRIPTION"
 msgstr ""
 "赤、白、青の水平三色旗は 17 "
 "世紀からネーデルラントの国旗および軍艦旗として使用されてきました。この旗は継続的に使用され続けているものとしては最古の三色旗のひとつです。"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA"
+msgstr "朝鮮民主主義人民共和国海軍"
+
+msgid "IDS_NAVAL_FLAG_NORTH_KOREA_DESCRIPTION"
+msgstr ""
+"朝鮮人民軍海軍の戦闘艦艇は、国家旗ともこの軍種の軍旗とも異なる旗を掲げています。赤い旗地は愛国心と戦闘精神を象徴しています。その中央には聖山白頭山が描かれ、朝鮮民主主義人民共和国の国旗の色彩で縁取られて太陽の光の中に輝き、革命の伝統の象徴である赤い星が頂に戴かれています。青と白の色彩は、独立と社会主義の勝利のために前進しようとする理想の純粋さを意味しています。"
 
 msgid "IDS_NAVAL_FLAG_NORWAY"
 msgstr "王立ノルウェー海軍"
@@ -50099,26 +50520,17 @@ msgstr "すべての任務"
 msgid "IDS_NEWBIE_QUESTS_FULL_LIST_HEADER"
 msgstr "すべての任務"
 
-msgid "IDS_NEWBIE_QUESTS_HEADER"
-msgstr "海軍課程"
-
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_COLON"
 msgstr "褒賞を取得:"
 
 msgid "IDS_NEWBIE_QUESTS_RECEIVED_TOOLTIP_COLON"
 msgstr "褒賞取得:"
 
-msgid "IDS_NEWBIE_QUESTS_RETURN_REWARD_DESC"
-msgstr "任務を達成して戦闘技術を復旧し、海戦の世界に早く戻りましょう。コース終了時には貴重な褒賞を獲得できます!"
-
 msgid "IDS_NEWBIE_QUESTS_REWARD_COLON"
 msgstr "達成褒賞:"
 
 msgid "IDS_NEWBIE_QUESTS_REWARD_TOOLTIP_COLON"
 msgstr "達成褒賞:"
-
-msgid "IDS_NEWBIE_QUESTS_SHIP_REWARD_DESC"
-msgstr "海の戦いの世界に慣れるための任務をこなしましょう。コース終了時には新しい艦艇を獲得できます!"
 
 msgid "IDS_NEWBIE_QUESTS_START_TIP_CHAIN_BUTTON"
 msgstr "ヒントを確認"
@@ -50156,16 +50568,22 @@ msgstr "現在のレベル:"
 msgid "IDS_NEWBIE_QUEST_DONE_TASKS_COUNT"
 msgstr "任務達成数:"
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE_DESC"
-msgstr "戦闘で遂行される任務です。これらを達成することで、艦船の操縦技術、射撃の精度、そして戦術的マスタリーを向上させることができます。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_BATTLE"
+msgstr "戦闘で達成する任務です。これらを達成することで、艦艇の操縦技術、精度、戦術マスタリーを磨くことができます。"
 
-msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION_DESC"
-msgstr "このカテゴリの任務は、ポートで実行されます。これらをこなすことで、アイテムの管理方法や艦艇の戦闘準備を学ぶことができます。"
+msgid "IDS_NEWBIE_QUEST_ICON_HINT_PREPARATION"
+msgstr "このカテゴリの任務は港で達成します。これらを達成することで、アイテムの管理や、艦艇を戦闘に備えて準備する方法を学べます。"
 
 msgid "IDS_NEWBIE_QUEST_NEW_TASK_ON_LEVEL"
 msgstr "以下の任務は、%(level)sアクセスレベルで開放されます"
 
+msgid "IDS_NEWBIE_QUEST_N_TASK_NUMBER_PINNED_TASK"
+msgstr "任務 %(task)s"
+
 msgid "IDS_NEWBIE_QUEST_N_THRESHOLD"
+msgstr "レベル %(level)s:"
+
+msgid "IDS_NEWBIE_QUEST_N_THRESHOLD_PINNED_TASK"
 msgstr "レベル %(level)s:"
 
 msgid "IDS_NEWBIE_QUEST_PREPARATION_MOTIVATOR_PIN_HINT"
@@ -50178,7 +50596,7 @@ msgid "IDS_NEWBIE_QUEST_PROGRESSION_HEADER"
 msgstr "進捗"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_DESC"
-msgstr "各進捗レベルには 5 つの任務が含まれます。任務達成時の褒賞は自動的に付与され、最終褒賞は艦艇となります!"
+msgstr "任務を達成して次の進行レベルへ進みましょう。すべてのレベルをクリアすると、最終褒賞を獲得できます!"
 
 msgid "IDS_NEWBIE_QUEST_PROGRESSION_TOOLTIP_HEADER"
 msgstr "進捗"
@@ -50397,6 +50815,9 @@ msgstr "ステーション 402"
 msgid "IDS_NOT_MORE_THAN"
 msgstr "最長"
 
+msgid "IDS_NOT_PINNED_TASKS"
+msgstr "その他"
+
 msgid "IDS_NOT_PURCHASED"
 msgstr "未購入"
 
@@ -50601,6 +51022,12 @@ msgstr "国籍未設定"
 
 msgid "IDS_NO_NEW_SYSTEM_MESSAGES"
 msgstr "メッセージなし"
+
+msgid "IDS_NO_PINNED_CAMPAIGNS_TASKS"
+msgstr "選択中のキャンペーン任務はありません。戦闘任務画面で遂行する任務を選ぶと、戦闘中に進行状況を確認できます。"
+
+msgid "IDS_NO_PINNED_SSE_TASKS"
+msgstr "優先任務はありません。戦闘任務画面で選択してピン留めすると、戦闘中に進行状況を確認できます。"
 
 msgid "IDS_NO_READY_PLAYERS_IN_OTHER_FORMATION_TOOLTIP"
 msgstr "敵チームのプレイヤーが戦闘準備未完了"
@@ -56904,6 +57331,9 @@ msgstr "AP 弾の装甲貫通力"
 msgid "IDS_PARAMS_MODIFIER_ARTILLERYRELOADCOEFF"
 msgstr "主砲の装填時間"
 
+msgid "IDS_PARAMS_MODIFIER_ASHERANGEBONUS"
+msgstr "空襲範囲 (HE)"
+
 msgid "IDS_PARAMS_MODIFIER_ASMAXHEALTHCOEFF"
 msgstr "飛行機隊の HP"
 
@@ -57439,6 +57869,9 @@ msgstr "主砲 SAP 弾のダメージ"
 msgid "IDS_PARAMS_MODIFIER_GMDAMAGECOEFF"
 msgstr "主砲弾ダメージ"
 
+msgid "IDS_PARAMS_MODIFIER_GMDRUMSHOTDELAY"
+msgstr "連続斉射の再装填時間と斉射間隔"
+
 msgid "IDS_PARAMS_MODIFIER_GMHEAVYCRUISERCALIBERDAMAGECOEFF"
 msgstr "主砲口径 190 mm 以上での主砲 AP 弾のダメージ"
 
@@ -57728,7 +58161,7 @@ msgid "IDS_PARAMS_MODIFIER_HYDROPHONEWAVERADIUS"
 msgstr "艦発見距離"
 
 msgid "IDS_PARAMS_MODIFIER_IGNOREPTZBONUS"
-msgstr "対水雷防御: ダメージ"
+msgstr "対水雷防御に命中した際の魚雷と機雷のダメージ"
 
 msgid "IDS_PARAMS_MODIFIER_INFINITEWORKHYDROPHONE"
 msgstr "常時受動ソナー"
@@ -58385,7 +58818,7 @@ msgid "IDS_PARAMS_MODIFIER_TORPEDOVISIBILITYFACTOR"
 msgstr "魚雷の海面被発見距離"
 
 msgid "IDS_PARAMS_MODIFIER_UWCOEFFBONUS"
-msgstr "対水雷防御: ダメージ軽減"
+msgstr "対水雷防御に命中した魚雷から受けるダメージ"
 
 msgid "IDS_PARAMS_MODIFIER_UWSOURCEDMGREDUCTION"
 msgstr "魚雷、機雷、爆雷による被ダメージ"
@@ -58437,6 +58870,9 @@ msgstr "艦の被発見距離"
 
 msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORBYPLANE"
 msgstr "航空被発見距離"
+
+msgid "IDS_PARAMS_MODIFIER_VISIBILITYFACTORINSMOKE"
+msgstr "煙幕内での被発見距離"
 
 msgid "IDS_PARAMS_MODIFIER_VISIONDIST"
 msgstr "視程"
@@ -71848,6 +72284,15 @@ msgstr "穢れし者"
 msgid "IDS_PCEC163_LEGACY_CAMO"
 msgstr "犯罪者のマスク"
 
+msgid "IDS_PCEC500_STARTINGCAMO_TEMPLATE"
+msgstr "テンプレート"
+
+msgid "IDS_PCEC501_COMMONCAMO_TEMPLATE"
+msgstr "テンプレート"
+
+msgid "IDS_PCEC502_SUPERTESTCAMO_TEMPLATE"
+msgstr "テンプレート"
+
 msgid "IDS_PCEC990_TRIALS_BUDENY"
 msgstr "標的"
 
@@ -78048,7 +78493,7 @@ msgid "IDS_PCEE853_NY_2027_FLAG"
 msgstr "新年"
 
 msgid "IDS_PCEE853_NY_2027_FLAG_DESCRIPTION"
-msgstr "明けましておめでとうございます！"
+msgstr "明けましておめでとうございます!"
 
 msgid "IDS_PCEE854_VARMLAND_FLAG"
 msgstr "HSwMS Värmland"
@@ -78075,6 +78520,25 @@ msgid "IDS_PCEE856_SONGUN_FLAG_DESCRIPTION"
 msgstr ""
 "先軍政治 (ソングン) は、1990 "
 "年代に形成された朝鮮民主主義人民共和国の国家政策である。その主要原則「軍隊が第一」は、国家と社会生活における軍隊の主導的役割を掲げている。"
+
+msgid "IDS_PCEE857_QINGDI_FLAG"
+msgstr "青帝"
+
+msgid "IDS_PCEE857_QINGDI_FLAG_DESCRIPTION"
+msgstr ""
+"「紅」という漢字は赤色を意味し、中国文化では幸福、幸運、繁栄を象徴します。赤は中国の旧正月の祝いと深く結びついており、家や街路はこの色の紙飾りで彩られ、紅包"
+" (ホンバオ) と呼ばれる赤い封筒にお金を入れて、新年の幸福を親しい人々に願います。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG"
+msgstr "スウェーデン＝ノルウェー連合"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_DESCRIPTION"
+msgstr ""
+"二つの王国を一人の君主の下に統合したスウェーデン＝ノルウェー連合は、1814 年から 1905 年まで存在しました。1844 "
+"年、連合は独自の旗を制定し、そこには両国の国旗の色が組み合わされました。この旗は軍艦の艦首旗として使用され、またスウェーデンとノルウェーの国旗の左上部分にも描かれました。"
+
+msgid "IDS_PCEE858_EU_CA_FLAG_EXTRA_DESCRIPTION"
+msgstr "アップデート 27.1 でヨーロッパ巡洋艦が早期アクセスに登場したことを記念して。"
 
 msgid "IDS_PCEE859_HARALD_HARDRADE_FLAG"
 msgstr "HNoMS Harald Hardråde"
@@ -78112,6 +78576,14 @@ msgstr "三笠 '04"
 msgid "IDS_PCEE863_MIKASA_04_FLAG_DESCRIPTION"
 msgstr "日本海軍の提督旗は1897年から1945年まで使用されていた。東郷平八郎提督は日露戦争時の連合艦隊旗艦である戦艦三笠にこの旗を掲げていた。"
 
+msgid "IDS_PCEE865_ANSHAN_FLAG"
+msgstr "鞍山"
+
+msgid "IDS_PCEE865_ANSHAN_FLAG_DESCRIPTION"
+msgstr ""
+"1954 "
+"年、中華人民共和国で「戦功章」が制定されました。これは、国の自由と独立を求める闘いにおける中国人民解放軍の兵士の功績を称えるものでした。この勲章は、中国人民解放軍の全将兵、ソ連からの軍事顧問、そして海軍将校にも授与されました。"
+
 msgid "IDS_PCEE866_BEATTY_FLAG"
 msgstr "HMS Beatty"
 
@@ -78125,6 +78597,15 @@ msgstr "Duguesclin"
 msgid "IDS_PCEE867_DUGUESCLIN_FLAG_DESCRIPTION"
 msgstr ""
 "ベルトラン・デュ・ゲクランは百年戦争（1337〜1453年）期のフランスの軍指揮官。堅固な要塞を強襲で攻略する手腕で名を馳せ、1370年にはコネタブル（軍総司令官）に任じられた。デュ・ゲクランの一族の紋章には、赤い斜帯で斜めに切り裂かれた黒い双頭の鷲が描かれていた。"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG"
+msgstr "聖"
+
+msgid "IDS_PCEE873_HIJIRI_FLAG_DESCRIPTION"
+msgstr ""
+"708 "
+"年、秩父地方で日本列島初の銅鉱床が発見されました。金属の採掘と最初の貨幣の鋳造が始まると同時に、国に富をもたらした神々を祀るために、鉱山の近くに聖神社 "
+"(Hijiri) が建てられました。"
 
 msgid "IDS_PCEE998_SECRETSANTA_2"
 msgstr "サンタ求む 2016"
@@ -91119,8 +91600,29 @@ msgstr "Pyotr Velikiy"
 msgid "IDS_PFAB501_BEARN_STOCK"
 msgstr "Levasseur PL.108 "
 
+msgid "IDS_PFAB502_JOFFRE_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAB701_TONNERE_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFAB911_FOUDRE_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFAD501_BEARN_STOCK"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFAD502_JOFFRE_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD503_JOFFRE_PATROL_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFAD701_TONNERE_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFAD702_TONNERRE_PATROL_DB"
+msgstr "Bloch MB.170 B3"
 
 msgid "IDS_PFAD901_ASW_T6"
 msgstr "Br.521 Bizerte"
@@ -91140,6 +91642,18 @@ msgstr "LeO H-470"
 msgid "IDS_PFAD907_ASW_T6_CV"
 msgstr "Br.521 Bizerte"
 
+msgid "IDS_PFAD908_ASW_T8_CV"
+msgstr "Bloch MB.170 B.3"
+
+msgid "IDS_PFAD909_ASW_T10_CV"
+msgstr "Br.521 Bizerte"
+
+msgid "IDS_PFAD911_FOUDRE_DB"
+msgstr "SNCAC NC.1070"
+
+msgid "IDS_PFAD921_FOUDRE_PATROL_DB"
+msgstr "SNCAC NC.1070"
+
 msgid "IDS_PFAF001_HD780"
 msgstr "Dewoitine HD.780"
 
@@ -91157,6 +91671,24 @@ msgstr "Bloch MB.157"
 
 msgid "IDS_PFAF501_BEARN_STOCK"
 msgstr "Dewoitine D.373"
+
+msgid "IDS_PFAF504_JOFFRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF505_JOFFRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.790"
+
+msgid "IDS_PFAF711_TONERRE_PATROL_FIGHTER"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF721_TONNERRE_SUPP_INTERCEPTOR"
+msgstr "Dewoitine D.551"
+
+msgid "IDS_PFAF921_FOUDRE_PATROL_FIGHTER"
+msgstr "SNCASE SE.580"
+
+msgid "IDS_PFAF931_FOUDRE_SUPP_INTERCEPTOR"
+msgstr "SNCASE SE.580"
 
 msgid "IDS_PFAL501_BEARN_STOCK"
 msgstr "Vought V-156F"
@@ -92160,6 +92692,27 @@ msgstr "305 mm HE OEA Mle 1910 mod.1"
 msgid "IDS_PFPB001_BEARN_STOCK"
 msgstr "150-kg G.P. Mle 1930"
 
+msgid "IDS_PFPB002_GP50"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB003_GP100"
+msgstr "100-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB004_GP500"
+msgstr "500-kg G.P. Mle 1930 徹甲"
+
+msgid "IDS_PFPB005_TYPE_M_720KG"
+msgstr "720-kg Type M 徹甲"
+
+msgid "IDS_PFPB006_GP50_HE"
+msgstr "50-kg G.P. Mle 1930"
+
+msgid "IDS_PFPB007_GP500_HE"
+msgstr "500-kg G.P. Mle 1930 爆弾"
+
+msgid "IDS_PFPB008_TYPE_M_720KG_HE"
+msgstr "720-kg Type M 爆弾"
+
 msgid "IDS_PFPD100_DEPTH_113KG"
 msgstr "250 lb. Bomb Mk VIII"
 
@@ -92181,8 +92734,20 @@ msgstr "650-lb. Bomb Mk 55"
 msgid "IDS_PFPD106_DEPTH_CV_6"
 msgstr "100-lb. Bomb Mk VIII"
 
+msgid "IDS_PFPD107_DEPTH_CV_T8"
+msgstr "500-kg G.P. Mle 1930"
+
+msgid "IDS_PFPD108_DEPTH_CV_T10"
+msgstr "720-kg Type M"
+
 msgid "IDS_PFPR001_BEARN_STOCK"
 msgstr "RP3 25lb"
+
+msgid "IDS_PFPR002_RP3_18LB_HE_MK1"
+msgstr "PdR-3 18 lb Mle 1"
+
+msgid "IDS_PFPR003_RP3_60LB_HE_NO1_MK1"
+msgstr "PdR-3 60 lb No1 Mle 1"
 
 msgid "IDS_PFPS001_BEARN_STOCK"
 msgstr "500-kg G.P. Mle 1930"
@@ -92285,6 +92850,72 @@ msgstr "Torped M1947 mod 3"
 
 msgid "IDS_PFPT034_DUGUESCLIN"
 msgstr "550 mm 23DT"
+
+msgid "IDS_PFPT035_M26DAC"
+msgstr "400 mm M26DAC"
+
+msgid "IDS_PFPT036_M26DA"
+msgstr "400 mm M26DA"
+
+msgid "IDS_PFSA106"
+msgstr "Joffre"
+
+msgid "IDS_PFSA106_DESCR"
+msgstr ""
+"<p>フランス海軍唯一の航空母艦ベアルンは速力が低く、最新のダンケルク級およびリシュリュー級戦艦と共同行動するには不十分でした。1936 "
+"年、フランス海軍向けに新型高速航空母艦の設計が開始されました。同艦には、ド・グラース級巡洋艦向けに開発中だったものと同様の機関を搭載する予定でした。</p><p"
+" class=\"p_spacing\"> </p><p>本級 2 隻のうち 1 番艦ジョフルは、1938 年 11 月 18 "
+"日にサン・ナゼールの造船所で起工されました。1940 "
+"年、フランス降伏後に同艦の建造は中断されました。第二次世界大戦中および戦後、航空母艦の建造再開案がいくつか提案されましたが、実現したものはありませんでした。</p>"
+
+msgid "IDS_PFSA106_FULL"
+msgstr "Joffre"
+
+msgid "IDS_PFSA106_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA106_YEAR"
+msgstr "1938"
+
+msgid "IDS_PFSA108"
+msgstr "Tonnerre"
+
+msgid "IDS_PFSA108_DESCR"
+msgstr ""
+"<p>第二次世界大戦終結後、フランスは事実上ゼロから海軍を再建する必要に迫られました。その発展における優先事項の一つが航空母艦の建造であり、その有効性は戦時中に実証されていました。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>初期の提案の一つとして、戦前に起工された航空母艦ジョフルの建造再開が検討されましたが、当初の設計を大幅に改修することが前提でした。改修案は"
+" 2 種類作成されました。それらは航空燃料の搭載量増加、格納庫と航空機用エレベーターの配置変更、そして対空兵装の強化を盛り込んでいました。</p>"
+
+msgid "IDS_PFSA108_FULL"
+msgstr "Tonnerre"
+
+msgid "IDS_PFSA108_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA108_YEAR"
+msgstr "1945"
+
+msgid "IDS_PFSA110"
+msgstr "Foudre"
+
+msgid "IDS_PFSA110_DESCR"
+msgstr ""
+"<p>第二次世界大戦終結後、フランスは事実上自国の海軍を再建する必要に迫られました。海軍発展の新計画では、戦時中に有効性を証明した航空母艦に特別な位置づけが与えられました。</p><p"
+" class=\"p_spacing\"> </p><p>1943 "
+"年、自由フランス軍の管理下に入っていた未完成の戦艦ジャン・バールを航空母艦へ改装する構想が提案されました。しかし資源不足のため、この計画は断念せざるを得ませんでした。1945"
+" 年に計画が再検討され、改装費用は 35 億～50 億フラン、期間は 3 年から 5 年と見積もられました。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>しかし戦後のフランス経済の状況と造船能力の制約により、この計画の実現は困難でした。さらに、新造航空母艦は航空隊の規模で当時のイギリス艦やアメリカ艦に劣っていました。結局、改装は断念され、ジャン・バールは当初計画をわずかに変更して完成されました。</p>"
+
+msgid "IDS_PFSA110_FULL"
+msgstr "Foudre"
+
+msgid "IDS_PFSA110_NUMBER"
+msgstr "1"
+
+msgid "IDS_PFSA110_YEAR"
+msgstr "1945"
 
 msgid "IDS_PFSA506"
 msgstr "Béarn"
@@ -94040,8 +94671,26 @@ msgstr "431 mm/50 Mle 1940 (砲塔)"
 msgid "IDS_PFUA991_C10_ART_STOCK"
 msgstr "240 mm/55 Schneider Mle 1930 (砲塔)"
 
+msgid "IDS_PFUB531_CV6_TB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUB720_CV8_TB"
+msgstr "Bloch MB.175T"
+
+msgid "IDS_PFUB920_CV10_TB"
+msgstr "S.O.8000 Narval"
+
 msgid "IDS_PFUD501_DB_BEARN"
 msgstr "Vought V-156F"
+
+msgid "IDS_PFUD531_CV6_DB"
+msgstr "Breguet Br.810"
+
+msgid "IDS_PFUD720_CV8_DB"
+msgstr "Bloch MB.170 B3"
+
+msgid "IDS_PFUD920_CV10_DB"
+msgstr "SNCAC NC.1070"
 
 msgid "IDS_PFUE001_C1_ENG_STOCK"
 msgstr "推力: 3,200 馬力"
@@ -94133,6 +94782,9 @@ msgstr "推力: 110,000 馬力"
 msgid "IDS_PFUE522_ENG_AIGLE"
 msgstr "推力: 68,000 馬力"
 
+msgid "IDS_PFUE531_CV6_ENG"
+msgstr "推力: 125,000 馬力"
+
 msgid "IDS_PFUE601_C7_ENG_STOCK"
 msgstr "推力: 84,000 馬力"
 
@@ -94198,6 +94850,9 @@ msgstr "推力: 86,433 馬力"
 
 msgid "IDS_PFUE715_ENG_TST_TERRIBLE"
 msgstr "推力: 86,433 馬力"
+
+msgid "IDS_PFUE720_CV8_ENG"
+msgstr "推力: 141,000 馬力"
 
 msgid "IDS_PFUE801_C9_ENG_STOCK"
 msgstr "推力: 120,000 馬力"
@@ -94298,6 +94953,9 @@ msgstr "推力: 240,000 馬力"
 msgid "IDS_PFUE919_ENG_DUGUESCLIN"
 msgstr "推力: 132,000 馬力"
 
+msgid "IDS_PFUE920_CV10_ENG"
+msgstr "推力: 178,000 馬力"
+
 msgid "IDS_PFUE930_C11_ENG_STOCK"
 msgstr "推力: 220,000 馬力"
 
@@ -94309,6 +94967,15 @@ msgstr "推力: 220,000 馬力"
 
 msgid "IDS_PFUF501_FC1_BEARN"
 msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF531_CV6_FC"
+msgstr "Contrôle de vol Mle 6"
+
+msgid "IDS_PFUF720_CV8_FC"
+msgstr "Contrôle de vol Mle 8"
+
+msgid "IDS_PFUF920_CV10_FC"
+msgstr "Contrôle de vol Mle 10"
 
 msgid "IDS_PFUH001_C1_HULL_A"
 msgstr "Bougainville (A)"
@@ -94430,6 +95097,9 @@ msgstr "Normandie (A)"
 msgid "IDS_PFUH522_B6_HULL_B"
 msgstr "Normandie (B)"
 
+msgid "IDS_PFUH531_CV6_HULL"
+msgstr "Joffre"
+
 msgid "IDS_PFUH601_C7_HULL_A"
 msgstr "Algérie (A)"
 
@@ -94510,6 +95180,9 @@ msgstr "L'Africaine"
 
 msgid "IDS_PFUH718_HULL_BLACK_GASCOGNE"
 msgstr "Gascogne B."
+
+msgid "IDS_PFUH720_CV8_HULL"
+msgstr "Tonnerre"
 
 msgid "IDS_PFUH801_C9_HULL_A"
 msgstr "Saint-Louis (A)"
@@ -94618,6 +95291,9 @@ msgstr "La Rochelle"
 
 msgid "IDS_PFUH919_DUGUESCLIN"
 msgstr "Duguesclin"
+
+msgid "IDS_PFUH920_CV10_HULL"
+msgstr "Foudre"
 
 msgid "IDS_PFUH930_C11_HULL_STOCK"
 msgstr "Condé"
@@ -103624,6 +104300,9 @@ msgstr "ソナーピンガーの幅が広い"
 msgid "IDS_PINGER_WAVE_WIDTH_LOW"
 msgstr "ソナーピンガーの幅が狭い"
 
+msgid "IDS_PINNED_TASKS"
+msgstr "優先"
+
 msgid "IDS_PIPA002_152MM_53_HE_DUCA"
 msgstr "152 mm proiettili HE"
 
@@ -106762,7 +107441,7 @@ msgid "IDS_PJAM530_KUZURYU_TOP"
 msgstr "愛知 M6A1 B「南山」"
 
 msgid "IDS_PJAS001_F1M2"
-msgstr "三菱 F1M2 零式水觀"
+msgstr "三菱 F1M2 零式水観"
 
 msgid "IDS_PJAS002_YOKOSUKA_E1Y"
 msgstr "橫須賀 E1Y 十四式水偵"
@@ -106792,7 +107471,7 @@ msgid "IDS_PJAS010_KAWANISHI_E7K"
 msgstr "川西 E7K 九四式水偵"
 
 msgid "IDS_PJAS901"
-msgstr "三菱 F1M2-K 零式練習水觀"
+msgstr "三菱 F1M2-K 零式練習水観"
 
 msgid "IDS_PJEE001_JAPAN_DESC"
 msgstr "白い布の中央に、日の出を表す赤丸を配したデザインであり、国旗として正式に制定される以前から、長い歴史を有しています。"
@@ -107525,6 +108204,12 @@ msgstr "356 mm/45 41st Year Type (連装砲塔)"
 
 msgid "IDS_PJGM243_406MM_52_MK_5_16_QUADRUPLE"
 msgstr "406 mm/52 (MK-5-16 砲座)"
+
+msgid "IDS_PJGM251_203MM_50_TRIPLE"
+msgstr "203 mm/50 3rd Year Type No.2 (三連装砲塔)"
+
+msgid "IDS_PJGM252_203MM_50_TRIPLE_RF"
+msgstr "203 mm/50 3rd Year Type No.2 (三連装砲塔)"
 
 msgid "IDS_PJGM538_5IN54_MK16"
 msgstr "127 mm/54 Mk.16 (Mk.39 砲座)"
@@ -108402,6 +109087,12 @@ msgstr "457 mm AP/APC Type91"
 msgid "IDS_PJPA188_457MM_HE_HAKUSAN"
 msgstr "457 mm HE Type0"
 
+msgid "IDS_PJPA189_203MM_HE_HIJIRI"
+msgstr "203 mm HE Type0"
+
+msgid "IDS_PJPA190_203MM_AP_HIJIRI"
+msgstr "203 mm AP Type91"
+
 msgid "IDS_PJPA301_SHELL_305MM_AP_850LBS_SAND"
 msgstr "305 mm AP 850 lb. mod.1"
 
@@ -108892,6 +109583,12 @@ msgid "IDS_PJPT070_I2_SUB"
 msgstr "Type95 mod. 5"
 
 msgid "IDS_PJPT071_CHOKAI"
+msgstr "Type93"
+
+msgid "IDS_PJPT072_HIJIRI"
+msgstr "Type93 mod. 3"
+
+msgid "IDS_PJPT073_HIJIRI_2"
 msgstr "Type93"
 
 msgid "IDS_PJPT104_HOSHO_STOCK"
@@ -110925,6 +111622,25 @@ msgstr "1"
 msgid "IDS_PJSC530_YEAR"
 msgstr "1944"
 
+msgid "IDS_PJSC539"
+msgstr "聖"
+
+msgid "IDS_PJSC539_DESCR"
+msgstr ""
+"<p>第一次世界大戦中、造船官の平賀譲は排水量 11,000 t、単装砲塔に 305 mm 砲 3 門または 4 門を搭載する軽巡洋艦 X "
+"の設計案を作成しました。そのコンセプトは、ほぼ同時期に立案されたアメリカの偵察巡洋艦の構想案に似ていました。</p><p "
+"class=\"p_spacing\"> </p><p>1920 年代初頭、この設計案は 203 mm 砲 9 "
+"門を三基の砲塔に収め、さらに新型の両用砲と魚雷発射管を備えた重巡洋艦へと改められました。本艦は吹雪型駆逐艦と協同して行動する予定でした。しかし、この計画は実現せず、日本海軍は新造巡洋艦の建造ではなく、建造中の古鷹型の兵装を強化することを選びました。</p>"
+
+msgid "IDS_PJSC539_FULL"
+msgstr "聖"
+
+msgid "IDS_PJSC539_NUMBER"
+msgstr "1"
+
+msgid "IDS_PJSC539_YEAR"
+msgstr "1922"
+
 msgid "IDS_PJSC540"
 msgstr "筑後"
 
@@ -112499,6 +113215,9 @@ msgstr "410mm/50 十年式A型 三連装砲塔"
 msgid "IDS_PJUA821_C9_ART_STOCK"
 msgstr "203 mm/50 3rd Year Type No.2 (Model E 砲塔)"
 
+msgid "IDS_PJUA829_ART_HIJIRI"
+msgstr "203 mm/50 3rd Year Type No.2 (三連装砲塔)"
+
 msgid "IDS_PJUA831_D9_ART_STOCK"
 msgstr "127 mm/50 3rd Year Type (Type C 砲座)"
 
@@ -113332,6 +114051,9 @@ msgstr "推力: 135,000 馬力"
 
 msgid "IDS_PJUE822_B9_ENG_STOCK"
 msgstr "推力: 132,000 馬力"
+
+msgid "IDS_PJUE829_ENG_HIJIRI"
+msgstr "推力: 137,500 馬力"
 
 msgid "IDS_PJUE831_C9_ENG_STOCK"
 msgstr "推力: 152,000 馬力"
@@ -114214,6 +114936,9 @@ msgstr "大鳳 (A)"
 msgid "IDS_PJUH822_TAIHO_1945"
 msgstr "大鳳 (B)"
 
+msgid "IDS_PJUH829_HULL_HIJIRI"
+msgstr "聖"
+
 msgid "IDS_PJUH831_IZUMO_1938"
 msgstr "出雲 (A)"
 
@@ -115013,6 +115738,9 @@ msgstr "Type9"
 msgid "IDS_PJUS828_SUO_RARE_BEAST_BATTLESHIP"
 msgstr "Type 8 mod. 1"
 
+msgid "IDS_PJUS829_SUO_HIJIRI"
+msgstr "Type9"
+
 msgid "IDS_PJUS831_SUO"
 msgstr "Type9 mod. 1"
 
@@ -115477,6 +116205,9 @@ msgstr "Type90 mod. 1"
 
 msgid "IDS_PJUT819_TORP_HAKUSAN"
 msgstr "Type 8 mod. 1"
+
+msgid "IDS_PJUT829_TORP_HIJIRI"
+msgstr "Type93"
 
 msgid "IDS_PJUT901_D10_TORP_STOCK"
 msgstr "Type93"
@@ -129036,6 +129767,12 @@ msgstr "戦時迷彩"
 msgid "IDS_PWES400_TORDENSKJOLD_HOUND"
 msgstr "猟犬"
 
+msgid "IDS_PWES401_LOCHNESS_EA"
+msgstr "暗黒海域"
+
+msgid "IDS_PWES402_JOTUN_EA"
+msgstr "トロールの洞窟"
+
 msgid "IDS_PWES500_HALLAND_NY23"
 msgstr "銀の渦"
 
@@ -129734,11 +130471,12 @@ msgstr "Viribus Unitis"
 
 msgid "IDS_PWSB504_DESCR"
 msgstr ""
-"19 "
-"世紀の半ばから続いたイタリアとオーストリア＝ハンガリー帝国の海軍軍拡競争は、第一次世界大戦前に頂点に達しました。イタリアはラデツキー級戦艦の建造に対抗すべく、オーストリアのあらゆる艦艇よりも優れた弩級戦艦ダンテ・アリギエーリの建造を開始しました。これには対称的な対応が必要でした。提案された各種の予備的な計画案の中で、最も有望だったものは合計"
-" 12 門の主砲を 4 基の三連装砲塔に搭載する案でした。そして 1910 年に、初の新型戦艦となるフィリブス・ウニティスが起工されました。本艦は "
-"1912 年に就役して海軍の旗艦になり、地中海における最強の戦艦になりました。しかし終戦間際の 1918 年 11 月 1 "
-"日に、セルビア人・クロアチア人・スロベニア人王国への引き渡しの準備中だった本艦は、イタリアによって撃沈されました。"
+"<p>イタリアとオーストリア＝ハンガリーの海軍競争は、第一次世界大戦を前に頂点に達しました。オーストリアの艦艇を火力で上回るイタリアのドレッドノート、ダンテ・アリギエーリの建造に対抗して、オーストリア＝ハンガリーは独自の新型戦艦の開発に着手しました。1909"
+" 年、4 基の砲塔に計 12 門の主砲を備えた設計案が採用され、翌年にはトリエステで本級の 1 番艦ヴィリブス・ウニティスが起工されました。</p><p"
+" class=\"p_spacing\"> </p><p>1912 "
+"年に就役した本艦は、オーストリア＝ハンガリー海軍の旗艦となりました。第一次世界大戦前、本戦艦はフランツ・フェルディナント大公とその妻の遺体をトリエステへ運びました。戦争中、本艦は主にポーラの基地に所在し、時折訓練射撃のために出航するのみでした。1918"
+" 年 11 月 1 "
+"日、セルビア人・クロアチア人・スロベニア人王国の海軍への引き渡しを前に、ヴィリブス・ウニティスはイタリアの潜水工作員によって撃沈されました。</p>"
 
 msgid "IDS_PWSB504_FULL"
 msgstr "Viribus Unitis"
@@ -129754,9 +130492,13 @@ msgstr "Karl XIV Johan"
 
 msgid "IDS_PWSB509_DESCR"
 msgstr ""
-"ヴェルサイユ条約により、ドイツ海軍が新造する艦艇は排水量 10,000 "
-"トンまでに制限されていましたが、他国向けの艦艇の建造はこの制限の対象外でした。第一次世界大戦後、ドイツには未完成の艦艇が数百隻も残されていました。そのうち一部は後に竣工し、諸外国に売却されました。海軍力の強化を目指していたスウェーデンは、ドイツから戦艦を購入して竣工させるという選択肢を取る可能性もありました。その可能性を具現化した艦艇がこのカール"
-" 14 世ヨハンです。"
+"<p>ヴェルサイユ条約の条件により、ドイツは自国艦隊に排水量 10,000 "
+"トンを超える艦艇を保有することを許されませんでした。しかし、この制限は他国のためにドイツの造船所で艦艇を建造することには適用されませんでした。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>第一次世界大戦後、ドイツには戦争終結までに完成しなかった数百隻の艦艇が残されました。その一部は後に竣工され、海外へ売却されました。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>潜在的な発注者のひとつとなり得たのがスウェーデンでした。同国は艦隊を強化する方法を模索し、海外からの戦艦購入の可能性を検討していました。こうした計画の基礎として、ドイツの戦艦の"
+" 1 隻が利用される可能性がありました。</p>"
 
 msgid "IDS_PWSB509_FULL"
 msgstr "Karl XIV Johan"
@@ -129794,12 +130536,11 @@ msgstr "Gryf"
 
 msgid "IDS_PWSC101_DESCR"
 msgstr ""
-"1930 "
-"年代初頭、ポーランド海軍は当時のトレンドであった独立して運用できる大型の機雷敷設艦の建造を決定しました。この艦艇は駆逐艦に劣らない兵装を備え、平時には練習艦としても運用されることになっていました。本艦は"
-" 1934 年に起工され、その 2 年後に進水。1938 "
-"年に就役し、グルィフと命名されました。有事の際にはグディニャにあるポーランド唯一の海港を水と陸両方の攻撃から守るべく、機雷原を敷設する任務を負っていましたが、第二次世界大戦の初日となった"
-" 1939 年 9 月 1 日に、空襲により損傷しました。その 2 "
-"日後にはドイツの駆逐艦の部隊の砲撃と再度の空襲を受け、航空爆弾を複数被弾した後、沈没しました。"
+"<p>1930 "
+"年代初頭、ポーランド海軍は、単独行動が可能な大型機雷敷設艦を建造するという欧州全体の趨勢に従いました。本艦は駆逐艦に劣らない武装を備えることになり、平時には士官候補生の訓練に使用される予定でした。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>グリフはフランスのル・アーヴル造船所で建造されました。当初の計画では、ドイツまたはソ連との戦争の際、本艦はポーランドの主要港グディニャを海上からの上陸部隊から守るために機雷原を敷設することになっていました。しかし、第二次世界大戦の最初の数日で、グリフはドイツ航空機と駆逐艦の攻撃を受けました。1939"
+" 年 9 月 3 日、航空爆弾が数発命中した後、本艦はヘル港で沈没しました。</p>"
 
 msgid "IDS_PWSC101_FULL"
 msgstr "Gryf"
@@ -129890,7 +130631,11 @@ msgstr "Vestfold"
 
 msgid "IDS_PWSC109_DESCR"
 msgstr ""
-"1940–41年、スウェーデン海軍は、三基の砲塔に主砲六門を搭載する砲装艦の検討を進めていた。1941年案のさらなる改良は、装甲防御の増強と対空砲の強化という方向で行われるべきものであり、それは艦の主要寸法の増大、ひいては機関部の再配置をもたらすことになろう。"
+"<p>第二次世界大戦を前に、ノルウェーは艦隊拡張計画を採択しましたが、ドイツの侵攻とその後の占領によって実行できませんでした。</p><p "
+"class=\"p_spacing\"> </p><p>戦後、ノルウェーは海軍力の再建に着手し、1949 年に NATO "
+"に加盟しました。艦隊の主任務は沿岸海域の防衛、対潜戦、そしてソ連の上陸部隊への対処となりました。海軍の基幹は潜水艦でした。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>もしノルウェーが沿岸から離れた海域での行動も視野に入れていたなら、その艦隊には巡洋艦が加えられたかもしれません。北方海域での任務には、アメリカやイギリスの艦艇よりもノルウェー海軍の任務と要求に適合した、現代的なスウェーデン艦が適した選択肢となったでしょう。</p>"
 
 msgid "IDS_PWSC109_FULL"
 msgstr "Vestfold"
@@ -129939,11 +130684,13 @@ msgstr "Elli"
 
 msgid "IDS_PWSC506_DESCR"
 msgstr ""
-"巡洋艦エウジェニオ・ディ・サヴォイアは、1933 年 7 月にジェノヴァのアンサルド造船所で起工され、1936 年 1 "
-"月に就役しました。本艦は、スペイン共和国の封鎖に参加し、世界周航を行ったことで知られています。第二次世界大戦中にはカラブリア沖海戦やマルタ船団への攻撃など、地中海での軍事作戦に積極的に参加しました。1942"
-" 年の末にはアメリカ軍機による空襲を受け損傷しました。イタリア降伏後は練習艦として運用されました。終戦後の 1951 "
-"年に戦時賠償艦としてギリシャに引き渡され、エリという新たな艦名の下で王立ギリシャ海軍の旗艦および海軍司令官の本部となりました。本艦は 1952 年から "
-"1958 年にかけてギリシャ国王の公式訪問に使用されました。"
+"<p>エウジェニオ・ディ・サヴォイアは、ドゥーカ・ダオスタ級のイタリア巡洋艦で、1936 年にジェノヴァで起工されました。1937 "
+"年にはスペイン共和国に対する封鎖に参加し、1938 年から 39 年にかけては姉妹艦とともに世界一周航海を行いました。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>第二次世界大戦中、本艦は地中海での軍事行動に積極的に参加し、プンタ・スティーロ沖海戦や、マルタへ向かうイギリス船団に対する作戦に加わりました。1942"
+" 年末にはアメリカ航空機による損傷を受け、イタリア降伏後は練習艦として使用されました。</p><p class=\"p_spacing\"> "
+"</p><p>1950 年、本巡洋艦は賠償としてギリシャに引き渡されました。エリ (Elli) の名でギリシャ海軍の旗艦となり、1952 年から 58 "
+"年にかけてギリシャ国王の公式訪問に使用されました。</p>"
 
 msgid "IDS_PWSC506_FULL"
 msgstr "Elli"
@@ -130015,12 +130762,13 @@ msgstr "Tátra"
 
 msgid "IDS_PWSD102_DESCR"
 msgstr ""
-"1910 "
-"年代が終わる頃には、オーストリア＝ハンガリー帝国海軍で運用されていた駆逐艦は時代遅れになりつつありました。そこで海軍の指導者達は、諸外国の駆逐艦に劣らない"
-" 6 "
-"隻の近代的な駆逐艦の発注を決定。複数の造船会社がこれらの駆逐艦の設計案を提出しましたが、最終的にハンガリーのガンズ＝ダノビウス工場が発注を勝ち取りました。その結果として竣工した駆逐艦は、1915"
-" "
-"年のヴィエステ付近での小競り合いから作戦任務を開始し、この際にタトラは姉妹艦リカの支援を受けてイタリアの駆逐艦トゥルビネを撃沈しました。その後、本艦は第一次ドゥラッツォ海戦とオトラントのダムへの襲撃に参加しました。第一次世界大戦の終戦後に本艦はイタリア海軍に引き渡され、ファザナと改称されました。"
+"<p>20 世紀最初の 10 "
+"年の終わりまでに、オーストリア＝ハンガリー海軍で運用されていたフサール級水雷艇は著しく旧式化していました。艦隊増強計画の一環として、他国の同種艦艇と競合できる近代的な駆逐艦"
+" 6 隻が発注されました。</p><p class=\"p_spacing\"> "
+"</p><p>駆逐艦タトラはガンツ・ダヌビウス造船所で建造されました。1915 年 5 月 24 "
+"日、ヴィエステ付近での交戦中に、本艦は姉妹艦リカとともにイタリア駆逐艦トゥルビネを撃沈しました。1915 年 12 月 28 "
+"日、タトラはドゥラッツォ沖の第一次海戦に参加し、1917 年 12 "
+"月にはオトラント海峡海戦に加わりました。第一次世界大戦後、本艦はイタリア海軍に引き渡され、ファザーナと改名されました。</p>"
 
 msgid "IDS_PWSD102_FULL"
 msgstr "Tátra"
@@ -130036,10 +130784,13 @@ msgstr "Romulus"
 
 msgid "IDS_PWSD103_DESCR"
 msgstr ""
-"ワシントン海軍軍縮条約およびロンドン海軍軍縮条約の調印国の多くは、条約の文言の抜け穴を探しました。両条約は様々な艦種のサイズと兵装を規定しましたが、排水量"
-" 600 トン未満の艦艇は無制限の建造が可能でした。1930 年代のイタリアが建造した 32 "
-"隻のスピカ級水雷艇は、本格的な駆逐艦と同様の兵装と速力を備えていました。1939 "
-"年、スウェーデンはイタリアから同級で最古の艦艇であるスピカとアストーレを購入しました。両艦は、それぞれロムルスとレムスに改称されました。"
+"<p>ワシントン海軍軍縮条約とロンドン海軍軍縮条約の条件は戦闘艦艇の建造を制限していましたが、排水量 600 t "
+"未満の艦艇は数量的制限なしで建造することが認められていました。</p><p class=\"p_spacing\"> </p><p>1932-38 "
+"年、イタリア海軍にはスピカ級水雷艇 32 隻が加わりました。これらは形式上は制限の対象外でしたが、速力と兵装では前世代の駆逐艦に近いものでした。1939"
+" 年、スウェーデンはイタリアから本級の最初の 2 隻である「スピカ」と「アストレ」を購入し、それぞれ「ロムルス」と「レムス」と命名しました。</p><p"
+" class=\"p_spacing\"> </p><p>1940 "
+"年、両艦はイギリスに拿捕されました。イギリスはこれらの艦がドイツの手に渡ることを懸念していたためです。外交交渉の後、スウェーデンの 4 "
+"隻すべては解放されました。</p>"
 
 msgid "IDS_PWSD103_FULL"
 msgstr "Romulus"
@@ -130055,11 +130806,12 @@ msgstr "Klas Horn"
 
 msgid "IDS_PWSD104_DESCR"
 msgstr ""
-"艦隊を強化するために、スウェーデン政府はアメリカから数隻の「平甲板型」駆逐艦を入手する交渉を開始しました。購入は実現しませんでしたが、その設計を基にしたエーレンスケルド級駆逐艦が"
-" 1924 年に起工されました。更なる開発の結果、1929 年には改良型の設計案を用いた 2 "
-"隻の艦艇、クラース・ホルンとクラース・ウグラが起工されました。クラース・ホルン級のリードシップはマルメのコックムス造船所で建造されました。1941 年 "
-"9 "
-"月の軍事基地の爆発事故により、両駆逐艦は重大な被害を受け沈没しました。クラース・ウグラは修復されないまま退役しましたが、クラース・ホルンは浮揚され、姉妹艦の部品を利用して修理されました。"
+"<p>第一次世界大戦後、スウェーデン海軍は艦艇構成の更新を必要としていました。スウェーデン政府はアメリカ合衆国と、複数の「平甲板型」駆逐艦の購入について交渉を開始しました。取引は成立しませんでしたが、これらの艦の設計は、1924"
+" 年に起工されたスウェーデンのエーレンシェルド級駆逐艦の基礎となりました。1929 年には、本級のさらなる発展として、改良型の 2 "
+"隻「クラース・ホルン」と「クラース・ウグラ」が起工されました。</p><p class=\"p_spacing\"> "
+"</p><p>本級のネームシップである「クラース・ホルン」は、マルメのコクムス造船所で建造されました。1941 年 9 "
+"月、両駆逐艦はホルスフィエルデンにあるメルスグラン海軍基地での爆発により大破し、沈没しました。「クラース・ウグラ」は復旧されず、「クラース・ホルン」は姉妹艦の部品も用いて引き上げられ、修理されました。同駆逐艦は"
+" 1958 年まで現役にあり、その後は練習艦として使用されました。</p>"
 
 msgid "IDS_PWSD104_FULL"
 msgstr "Klas Horn"
@@ -130075,9 +130827,11 @@ msgstr "Visby"
 
 msgid "IDS_PWSD105_DESCR"
 msgstr ""
-"海軍力強化の一環として、1941 年にイェーテボリ級駆逐艦の改良型であるヴィスビィ級駆逐艦 4 "
-"隻が発注されました。同級のリードシップであるヴィスビィはイェーテボリのイェータフェルケン造船所で建造され、1942 年に進水し、1943 年 8 "
-"月に就役しました。長く「静かな」運用期間の後、同級駆逐艦は 1960 年代に対潜フリゲート艦に改装され、ヘリポートとロケット弾発射機が設置されました。"
+"<p>第二次世界大戦前、スウェーデン海軍には「エーレンシェルド」型と「クラース・ホルン」型の駆逐艦 4 隻が加わり、その後「ヨーテボリ」型の艦艇 6 "
+"隻も加わった。1941 年のホルスフィエルデンでの爆発で 3 隻の駆逐艦が大破したことを受け、さらに 4 "
+"隻の艦艇を建造することが決定された。</p><p class=\"p_spacing\"> </p><p>1943-44 "
+"年に就役した新シリーズは「ヴィスビー」と命名された。同型のネームシップはヨーテボリのイェータヴェルケン造船所で建造され、1982 "
+"年までスウェーデン海軍に在籍した。</p>"
 
 msgid "IDS_PWSD105_FULL"
 msgstr "Visby"
@@ -130093,10 +130847,10 @@ msgstr "Västerås"
 
 msgid "IDS_PWSD106_DESCR"
 msgstr ""
-"1933 年および 1934 "
-"年、ポーランド海軍は新型駆逐艦シリーズの建造を計画し、ヨーロッパ各国の造船会社による開発競争を実施しました。スウェーデンのマルメにあるコックムス造船所も、自社の設計案でこの開発競争に参加しました。同社の計画案は当時起工されたばかりのイェーテボリ級駆逐艦に基づくものでしたが、排水量は"
-" 50% "
-"増加し兵装も強化されていました。ヴェステロースは、スウェーデンによるこの計画案を具現化したものです。なお、開発競争ではイギリスの会社による設計案が勝利し、その結果としてグロム級駆逐艦が誕生しています。"
+"<p>1933-34 "
+"年、ポーランド海軍は新型駆逐艦の開発をめぐり欧州の造船業者による競争を実施した。スウェーデンのマルメにあるコックムス造船所もこの競争に参加した。同社の案は、建造が始まったばかりの「ヨーテボリ」型駆逐艦を基にしていたが、排水量が"
+" 1.5 倍に増大し、兵装も強化されていた。</p><p class=\"p_spacing\"> "
+"</p><p>競争にはイギリスの企業が勝利し、同社は後に「グロム」型駆逐艦を設計した。</p>"
 
 msgid "IDS_PWSD106_FULL"
 msgstr "Västerås"
@@ -130112,9 +130866,10 @@ msgstr "Skåne"
 
 msgid "IDS_PWSD107_DESCR"
 msgstr ""
-"ヴィスビィ級駆逐艦の建造と並行して、スウェーデンの造船会社は、他国の大型駆逐艦に匹敵する能力を有する、より大型の艦艇の建造を計画しました。技術的に最も真新しい点は主砲であり、両用砲を砲塔に搭載する予定でした。候補のひとつとなった基準排水量"
-" 1,800 トンの計画案では、4 "
-"隻の大型駆逐艦が建造される予定でした。スコーネは、スウェーデンによるこの計画案を具現化したものです。設計作業は継続され、後にエーランド級駆逐艦が誕生しました。"
+"<p>Visby "
+"級駆逐艦の建造と並行して、スウェーデンの造船技術者たちは、海外の大型駆逐艦と互角に渡り合える、より大型の艦艇の設計を進めていました。主な技術的新機軸は主砲兵装となる予定で、これを汎用化して砲塔に搭載することが計画されていました。</p><p"
+" class=\"p_spacing\"> </p><p>その一案は、基準排水量 1800 トンの設計でした。合計で 4 "
+"隻の大型駆逐艦を建造する計画でした。設計は続けられ、後にエーランド級駆逐艦の登場へとつながりました。</p>"
 
 msgid "IDS_PWSD107_FULL"
 msgstr "Skåne"
@@ -130130,11 +130885,11 @@ msgstr "Öland"
 
 msgid "IDS_PWSD108_DESCR"
 msgstr ""
-"新型駆逐艦にとって最高の設計案を選択する際に、スウェーデンの専門家たちは他国の艦艇を研究し、排水量が増加する一方で、主砲が射撃速度を向上させた「両用型」になっている傾向に着目しました。1941"
-" 年および 1942 年、排水量 1,750 ～ 2,500 トン、速度 35 ～ 38 ノット、主砲兵装として連装砲架 2 ～ 3 "
-"基を搭載する一連の艦艇計画案が提出されました。エーランドとウップランドは、射撃速度を最大にすべく設計された最新型の主砲砲架 2 "
-"基を搭載した折衷計画案に基づいて建造されました。この計画案そのものはすでに時代遅れだったものの、本艦は活躍を収めました。長年の運用期間を通じて、両駆逐艦は改修を"
-" 4 回受け、レーダーや最新型の対潜装備が搭載されました。"
+"<p>新型駆逐艦の最適な設計を選ぶにあたり、スウェーデンの専門家たちは外国艦艇を調査し、排水量の増大と主砲の汎用化という傾向に注目しました。1941-42"
+" 年には、排水量 1750 トンから 2500 トン、主砲として連装砲塔 2 基または 3 基を備える艦艇設計案のシリーズが提示されました。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>本級のネームシップである駆逐艦エーランドは、最大射撃速度を想定した最新の主砲塔を兵装として搭載しました。就役期間中、この駆逐艦は 4 "
+"回のアップグレードを受け、レーダーや対潜装備の搭載が行われました。</p>"
 
 msgid "IDS_PWSD108_FULL"
 msgstr "Öland"
@@ -130150,9 +130905,10 @@ msgstr "Östergötland"
 
 msgid "IDS_PWSD109_DESCR"
 msgstr ""
-"1951 ～ 1956 年に建造されたハッランド級駆逐艦は、サイズが巨大で高価でした。このため、計画した駆逐艦戦隊 2 "
-"個を完成させるために、エーランド級駆逐艦に基づくより安価な計画案が採用されました。リードシップのエステルイェートランドはイェーテボリで建造されました。1961"
-" 年、駆逐艦エーランドと共に、本艦はヨーロッパ各地の海域を巡る長い航海を行い、9 つの港を訪問しました。"
+"<p>1951-56 年に建造された Halland 型駆逐艦は、大きすぎて高価だったため、計画されていた 2 個の駆逐隊の建造には、Öland "
+"型を基にしたより安価な設計が選ばれた。4 隻が 1955 年に起工された。</p><p class=\"p_spacing\"> "
+"</p><p>本型のネームシップである Östergötland は、ヨーテボリの造船所で建造された。1961 年、駆逐艦 Öland "
+"と共に欧州海域への長期航海を行い、9 つの港に寄港した。</p>"
 
 msgid "IDS_PWSD109_FULL"
 msgstr "Östergötland"
@@ -130168,10 +130924,10 @@ msgstr "Halland"
 
 msgid "IDS_PWSD110_DESCR"
 msgstr ""
-"エーランド級駆逐艦 2 隻の追加建造が中止された代わりに、1951 "
-"年に駆逐艦ハッランドとスモーランドが改良型計画案に基づいて起工されました。両艦の排水量は 50% "
-"増加し、より先進的な対空兵装と無線技術兵装、そして新型主砲が搭載されました。リードシップのハッランドは 1952 年に進水し、1955 "
-"年に就役しました。トレ・クロノール級巡洋艦の退役により、ハッランド級駆逐艦はスウェーデン海軍最大の艦艇となりました。"
+"<p>駆逐艦 Halland と Småland は、Öland 型の追加 2 隻の建造が中止された後、1951 年に起工された。新造艦は排水量が "
+"1.5 倍に増大し、対空兵装と無線装備がより充実し、さらに新型の主砲を備えていた。</p><p class=\"p_spacing\"> "
+"</p><p>本型のネームシップである Halland は、ヨーテボリの造船所で建造された。Tre Kronor 型巡洋艦が退役すると、Halland "
+"型駆逐艦はスウェーデン海軍最大の艦艇となった。</p>"
 
 msgid "IDS_PWSD110_FULL"
 msgstr "Halland"
@@ -130187,10 +130943,10 @@ msgstr "Dalarna"
 
 msgid "IDS_PWSD111_DESCR"
 msgstr ""
-"スウェーデン艦隊の発展計画によると、主力戦術ユニットは嚮導艦が率いる複数の駆逐艦からなる部隊となるはずでした。トレ・クロノール級軽巡洋艦が嚮導艦役を務めましたが、1940"
-" 年代の後半には特別な戦隊嚮導艦の建造という代替案が検討されました。1947 年には、基準排水量がそれぞれ 2,400 トン、3,000 "
-"トン、4,660 トンの 3 種類の設計草案が検討用に提出されました。ダーラナは、120 mm 連装砲架 3 基と魚雷発射管 2 基を搭載した "
-"3,000 トン級の嚮導艦計画案を具現化したものです。"
+"<p>スウェーデン海軍の発展計画によれば、主要な戦術単位は、嚮導艦を先頭とする駆逐艦戦隊となるべきでした。当初この役割はトル・クロノル級巡洋艦に割り当てられていましたが、1940"
+" 年代後半には、この目的のための専用艦を建造する可能性が検討されました。</p><p class=\"p_spacing\"> </p><p>1947 "
+"年 3 月 21 日、基準排水量 2,400 トン、3,000 トン、4,660 トンの戦隊嚮導艦に関する三つの計画が審議に提出されました。排水量 "
+"3,000 トンの計画では、三基の連装 120mm 砲および二基の魚雷発射管からなる兵装を搭載する予定でした。</p>"
 
 msgid "IDS_PWSD111_FULL"
 msgstr "Dalarna"
@@ -130206,12 +130962,14 @@ msgstr "Muavenet"
 
 msgid "IDS_PWSD205_DESCR"
 msgstr ""
-"1938 年、トルコはイギリスに最新の I 級駆逐艦を 4 隻発注しました。しかし第二次世界大戦の勃発に伴い、そのうちムアヴェネトを含む 2 "
-"隻はイギリスによって購入されました。ムアヴェネトはインコンスタントとしてイギリス海軍に就役し、本国艦隊で任務を開始した後、東洋艦隊に移籍し、マダガスカル周辺での水陸両用作戦に参加しました。1942"
-" 年の夏には、マルタ島への護送船団に加わっていました。その後、大西洋で戦い、北へ向かう船団を護衛し、ノルマンディー上陸作戦を援護しました。そして終戦後の"
-" 1946 "
-"年にトルコに返還され、ムアヴェネトという艦名を取り戻しました。この艦名は、第一次世界大戦のガリポリ戦役の最中にイギリス戦艦ゴライアスを撃沈した駆逐艦ムアヴェネティ・ミッリイェ"
-" (国民の支援) に敬意を表したものです。"
+"<p>第一次世界大戦後、トルコ海軍は主に旧式かつ少数の艦艇で構成されていました。海軍の近代化を目指し、トルコは 1938 年にイギリスへ最新型 I 級艦"
+" 4 隻を発注しました。しかし第二次世界大戦の勃発に伴い、そのうちの 2 隻、Muavenet と Gayret "
+"は本国艦隊によって購入されました。</p><p class=\"p_spacing\"> </p><p>HMS Inconstant となった "
+"Muavenet "
+"は、マダガスカルでの上陸作戦やマルタへの船団護送に参加し、大西洋で戦いつつ北極航路の船団を護衛し、ノルマンディー上陸作戦の掩護を行いました。</p><p"
+" class=\"p_spacing\"> </p><p>1946 年、本艦はトルコへ返還され、再び Muavenet "
+"の名を得ました。これはダーダネルス作戦中にイギリス戦艦 Goliath を撃沈した駆逐艦 Muavenet-i Milliye "
+"にちなむものです。</p>"
 
 msgid "IDS_PWSD205_FULL"
 msgstr "Muavenet"
@@ -130227,11 +130985,14 @@ msgstr "Stord"
 
 msgid "IDS_PWSD206_DESCR"
 msgstr ""
-"第二次世界大戦の勃発に伴い、イギリスは駆逐艦の大量建造を 8 隻単位で開始しました。そして原則として、全ての駆逐艦に 4 基の 102 ～ 120 mm"
-" 砲の単装砲座と 1 ～ 2 基の四連装魚雷発射管を搭載することになっていました。そのうちの 2 "
-"隻がノルウェー海軍に貸与され、ストルドおよびスヴェンナーと命名されました。ストルドは 1943 年 9 月に就役し、1943 年から 1944 "
-"年にかけて北大西洋における作戦と北極船団の護衛に参加しました。そして北岬海戦においてはドイツ戦艦シャルンホルストの撃沈に寄与しました。1944 "
-"年にはノルマンディー上陸作戦の援護に参加し、その後にソ連に向かう船団の護衛に復帰しました。終戦後、ストルドはノルウェー海軍の旗艦になりました。"
+"<p>第二次世界大戦の勃発に伴い、イギリスは駆逐艦を 8 "
+"隻ずつ量産する大規模建造を開始した。基となったのは戦前の設計であり、生産を急ぐため構造は簡素化された。駆逐艦は 102-120 mm 口径の砲 4 "
+"門と、1-2 基の 4 連装魚雷発射管を装備していた。</p><p class=\"p_spacing\"> </p><p>駆逐艦 HMS サクセスと "
+"HMS シャークの 2 隻は、建造段階でノルウェーに引き渡された。両艦はストールとスヴェンナーと命名された。</p><p "
+"class=\"p_spacing\"> </p><p>1943-1944 年、ストールは北大西洋での作戦に参加し、北極海の船団を護衛した。1943 年"
+" 12 月 26 日、ノールカップ岬沖の戦いで、同艦はドイツ戦艦シャルンホルストの撃沈に加わり、同艦へ魚雷 4 本を発射して命中させた。</p><p "
+"class=\"p_spacing\"> </p><p>1944 "
+"年夏、同駆逐艦はノルマンディー上陸作戦を掩護し、その後はソ連への船団護衛に戻った。戦後、ストールはノルウェーの所有となり、海軍の旗艦、後に練習艦として運用された。</p>"
 
 msgid "IDS_PWSD206_FULL"
 msgstr "Stord"
@@ -130247,9 +131008,13 @@ msgstr "Grom"
 
 msgid "IDS_PWSD207_DESCR"
 msgstr ""
-"グロムとブウィスカヴィツァは 1937 "
-"年に就役し、当時の最新鋭フランス駆逐艦に次いで、ヨーロッパ最強の駆逐艦となりました。第二次世界大戦が始まると、これらの駆逐艦はバルト海を突破してイギリスへ向かい、ポーランドへの船団護衛に就く予定でした。しかし、ポーランド陥落により船団は結成されず、グロムはイギリス海軍の指揮下に入り、ノルウェーキャンペーンに参加しました。1940"
-" 年 5 月 4 日、駆逐艦の魚雷発射管に爆弾が直撃し、魚雷が誘爆した結果、グロムは沈没しました。"
+"<p>ドイツとソ連における新型戦闘艦の建造は、ポーランド海軍首脳部に海軍の近代化を開始させた。1936 年には、大型駆逐艦 4 隻の建造を含む 6 "
+"か年計画が採択された。</p><p class=\"p_spacing\"> </p><p>1935 "
+"年、イギリスの造船所でグロムとブウィスカヴィツァが起工され、両艦は当時のヨーロッパで最強クラスの駆逐艦となった。</p><p "
+"class=\"p_spacing\"> "
+"</p><p>第二次世界大戦の勃発に伴い、両艦は「ペキン」作戦の下、バルト海を突破してイギリスへ向かった。グロムはイギリス海軍の指揮下に入り、ノルウェー・キャンペーンに参加した。</p><p"
+" class=\"p_spacing\"> </p><p>1940 年 5 月 4 日、ドイツの爆撃機ハインケル He 111 "
+"が投下した爆弾が同駆逐艦の魚雷発射管に命中した。魚雷の爆発により艦は急速に沈没し、乗員 59 名が死亡した。</p>"
 
 msgid "IDS_PWSD207_FULL"
 msgstr "Grom"
@@ -130265,13 +131030,14 @@ msgstr "Split"
 
 msgid "IDS_PWSD208_DESCR"
 msgstr ""
-"1930 "
-"年代、フランスの専門家陣はユーゴスラビア海軍からの発注により、ル・ファンタスクをベースとした大型駆逐艦を設計しました。ボイラーとタービンのプラントと射撃管制装置は、それぞれイギリスとフランスで購入されました。スプリトは、本艦が建造された都市に因んだ艦名であり、1939"
-" 年に起工され、5 門のチェコスロバキア製の 140 mm 砲を搭載することになっていました。ところがスプリト市は 1941 "
-"年にイタリア軍によって占領され、イタリア軍は本艦を竣工させることを決定しました。そして 1943 "
-"年に本艦はスパラートと改称されて進水しました。しかしイタリアの降伏後、本艦は港内で座礁させられました。ユーゴスラビアは終戦後の 1948 "
-"年に本艦の建造作業を再開したものの、もはやチェコスロバキアから兵装を確保することはできなくなっていたため、最終的にはイギリスおよびアメリカの兵装を搭載する形で竣工しました。本艦は"
-" 1959 年に就役し、即座に海軍の旗艦になりました。"
+"<p>1930 年代、ユーゴスラビア海軍の依頼により、フランスの技術者たちはフランスの Le Fantasque "
+"級を基に大型駆逐艦の設計を行いました。ボイラータービン機関はイギリスで、射撃管制システムはフランスで購入されました。</p><p "
+"class=\"p_spacing\"> </p><p>Split は 1939 年に起工されました。当初の設計では、チェコスロバキア製の 140 mm"
+" 砲 5 門を搭載する予定でした。1941 年、この駆逐艦はイタリア軍に捕獲され、建造を続行することが決定されました。1943 年、艦は Spalato"
+" と改名されて進水しましたが、竣工には至りませんでした。イタリア降伏後、この駆逐艦は港内で直接座礁させられました。</p><p "
+"class=\"p_spacing\"> </p><p>1948 "
+"年、ユーゴスラビアは変更された設計に基づいて建造を再開しました。艦にはイギリス製およびアメリカ製の兵装が搭載されました。1959 年、元の名前に戻った "
+"Split は艦隊に編入され、すぐにその旗艦となりました。</p>"
 
 msgid "IDS_PWSD208_FULL"
 msgstr "Split"
@@ -130287,12 +131053,13 @@ msgstr "L. Katsonis"
 
 msgid "IDS_PWSD209_DESCR"
 msgstr ""
-"1920 "
-"年代の後半に、ギリシャ海軍の指導者達の間で、より多くの通常の艦艇の建造に投資すべきか、あるいはより少ないながらもより強力な艦艇を建造すべきかという論争がありました。しかし前者のアプローチが優勢になり、1929"
-" 年にトルコはイタリアから 4 隻の駆逐艦を購入しました。最終的にギリシャはイタリアからさらに簡素な技術を駆使して造られた 4 "
-"隻の駆逐艦を購入しています。後者のアプローチを取っていた場合、140 mm 砲を搭載した大型艦艇を 2 "
-"隻発注していたことが予想されます。最も適していたアプローチは、イギリス海軍本部が当時検討していた艦隊巡洋艦の事前設計の 1 つ、すなわち 6 門の "
-"140 mm 砲を搭載した E 級巡洋艦だったと言えます。ランブロス・カトソニスは、ギリシャ国民の解放闘争の指導者に因んだ艦名です。"
+"<p>1920 年代末までに、ギリシャ海軍は刷新を必要としていました。19 世紀末から 20 "
+"世紀初頭に建造された旧式艦は徐々に艦隊から除籍されていました。司令部は、通常の駆逐艦をより多く建造するか、数は少なくてもより強力な艦艇に重点を置くかという選択を迫られました。最終的に最初の方針が採用され、1929"
+" 年、ギリシャはイタリアに簡略化・低コスト化された駆逐艦 4 隻の建造を発注しました。</p><p class=\"p_spacing\"> "
+"</p><p>代替案としては、140 mm "
+"兵装を備えたやや大型の艦艇を数隻建造する可能性もありました。基礎として、イギリスの武器庫で検討されていた艦隊巡洋艦の予備設計の一つ、「E "
+"案」を採用することもできました。これは 140 mm 砲 6 門を搭載するものでした。</p><p class=\"p_spacing\"> "
+"</p><p>Lambros Katsonis は、ギリシャ国民の民族解放闘争の活動家にちなんで命名されました。</p>"
 
 msgid "IDS_PWSD209_FULL"
 msgstr "Lambros Katsonis"
@@ -130308,8 +131075,11 @@ msgstr "Gdańsk"
 
 msgid "IDS_PWSD210_DESCR"
 msgstr ""
-"質が量に勝るという考えに従い、ポーランド海軍の指導部は、軽巡洋艦に対抗可能な大型駆逐艦である「十字軍艦」の構想を打ち出した。1930 "
-"年代末には、そのような艦艇の設計案がいくつか検討された。技術的要件に合致していたのはモガドール級駆逐艦で、多くの点で軽巡洋艦に匹敵し、一部の性能では凌駕していた。もしこのような艦艇がフランスで建造されていたならば、戦後にはソ連製の対空システム、レーダー、魚雷が装備されていただろう。"
+"<p>1930 "
+"年代、ポーランド軍部は大型駆逐艦の建造を計画していました。これらの艦は、兵装の品質と戦闘能力によって敵の同種艦艇を上回るはずでした。このような艦は「十字軍艦」と呼ばれ、軽巡洋艦とさえ対抗することを意図していました。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>この説明に当てはまるのがフランスのモガドール級駆逐艦で、いくつかの点では軽巡洋艦に匹敵し、速度などの一部の点ではそれを上回っていました。もしポーランドがこの級の艦艇をフランスに発注していたなら、戦後まで生き残った駆逐艦は"
+" 1950 ～ 60 年代にソ連の防空システム、レーダー装備、魚雷を搭載できたかもしれません。</p>"
 
 msgid "IDS_PWSD210_FULL"
 msgstr "Gdańsk"
@@ -130325,11 +131095,13 @@ msgstr "Blyskawica"
 
 msgid "IDS_PWSD501_DESCR"
 msgstr ""
-"Peking 作戦の計画に基づき、ブウィスカヴィツァと姉妹艦グロムは 1939 年 9 "
-"月にイギリスへと脱出し、同国で北大西洋での作戦のために改装されました。1940 "
-"年、本艦はノルウェーの戦いとダンケルク撤退作戦に参加しました。本駆逐艦は大西洋での護衛および哨戒活動にも従事し、軍用輸送船を護衛しました。 1944 "
-"年、ブウィスカヴィツァはウェサン島沖海戦でドイツ駆逐艦と戦い、ノルマンディーでは上陸部隊を支援しました。ポーランドの新政府に引き渡された後、本駆逐艦は近代化され、主砲と対空砲はソ連式の兵装に交換されました。1976"
-" 年 5 月、ブウィスカヴィツァはグディニャで博物館船になりました。"
+"<p>ポーランドの駆逐艦ブウィスカヴィツァは、グロム級の 2 番艦で、1935 年 9 月に起工されました。</p><p "
+"class=\"p_spacing\"> </p><p>1939 "
+"年、本艦は姉妹艦とともにイギリスへ脱出し、同国で北大西洋での行動に備えた改装を受けました。1940 "
+"年、ブウィスカヴィツァはノルウェー戦役およびダンケルクからのイギリス軍撤退に参加しました。その後は大西洋での船団護衛任務や哨戒作戦に参加し、軍隊輸送船を護衛しました。1944"
+" 年にはノルマンディー上陸作戦中の部隊を援護しつつ、ウェサン島沖の戦いでドイツ駆逐艦と交戦しました。</p><p "
+"class=\"p_spacing\"> </p><p>1947 年、本艦は新しいポーランド政府に引き渡されました。1976 年 5 "
+"月、ブウィスカヴィツァはグディニャで博物館船となりました。</p>"
 
 msgid "IDS_PWSD501_FULL"
 msgstr "Blyskawica"
@@ -130345,10 +131117,13 @@ msgstr "Piorun"
 
 msgid "IDS_PWSD507_DESCR"
 msgstr ""
-"HMS Nerissa は、英国の N 級駆逐艦で、クライドバンクの造船所で建造され、ポーランド海軍に移管され、ORP Piorun "
-"と命名されました。1941 年 5 月、第 4 "
-"駆逐艦戦隊の一員として、ビスマルク追撃戦に参加しました。その後、ピオルンは地中海に転属し、マルタ船団の護衛や連合軍のシチリア上陸作戦の支援に従事しました。1944"
-" 年、同艦は大西洋に戻り、ウエサン沖でのドイツ駆逐艦との戦闘に参加しました。"
+"<p>HMS ネリッサは N 級駆逐艦で、スコットランドのジョン・ブラウン造船所で建造されました。就役の 1 "
+"か月前に本艦はポーランド海軍に引き渡され、ORP ピオルンと改名されました。</p><p class=\"p_spacing\"> "
+"</p><p>1941 年 5 月、ピオルンは第 4 "
+"駆逐艦戦隊の一員としてビスマルク追撃戦に参加しました。その後、本艦は地中海へ移り、マルタへの船団を護衛しました。1943 "
+"年夏にはシチリア島への連合軍上陸を援護しました。1944 年 6 "
+"月、大西洋に戻ったピオルンはウェサン島沖でドイツ駆逐艦との戦いに参加しました。</p><p class=\"p_spacing\"> "
+"</p><p>1946 年、本駆逐艦はイギリスに返還され、HMS ノーブルと改名されました。イギリス海軍で 1955 年まで運用されました。</p>"
 
 msgid "IDS_PWSD507_FULL"
 msgstr "Piorun"
@@ -130364,10 +131139,12 @@ msgstr "Orkan"
 
 msgid "IDS_PWSD508_DESCR"
 msgstr ""
-"M 級駆逐艦、HMS Myrmidon は、1939 年 12 月にスコットランドのフェアフィールド造船所で起工され、1942 年 3 "
-"月に進水、1942 年 11 月 18 日に就役しました。就役当日、艦はポーランド乗組員に厳かに引き渡され、駆逐艦は ORP Orkan "
-"と命名されました。この駆逐艦は北極海で活動し、北方コンボイの護衛に参加しました。SC-143 コンボイの護衛任務中、ドイツ潜水艦 U-378 "
-"からの魚雷を受けて被弾し、沈没しました。"
+"<p>HMS Myrmidon は M 級駆逐艦で、1939 年 12 月にスコットランドの Fairfield "
+"造船所で起工されました。就役時、本艦はポーランド人乗組員に引き渡され、ORP Orkan に改名されました。</p><p "
+"class=\"p_spacing\"> </p><p>第二次世界大戦中、本駆逐艦は北極コンボイを護衛しました。1943 年 7 "
+"月、本艦はジブラルタルからイギリスへ、ポーランド軍最高司令官ヴワディスワフ・シコルスキの遺体を輸送しました。</p><p "
+"class=\"p_spacing\"> </p><p>1943 年 10 月 8 日、コンボイ SC-143 を護衛中、Orkan はドイツ潜水艦 "
+"U-378 の魚雷が命中し、数分で沈没しました。</p>"
 
 msgid "IDS_PWSD508_FULL"
 msgstr "Orkan"
@@ -130383,10 +131160,14 @@ msgstr "Velos"
 
 msgid "IDS_PWSD509_DESCR"
 msgstr ""
-"ボストンで建造されたフレッチャー級駆逐艦シャレットは、太平洋で戦い、空母を護衛し、通商破壊作戦を行い、レイテ沖海戦に参加しました。 本艦は 1947 "
-"年に予備役となりましたが、1959 年にアメリカからギリシャに引き渡され、「ヴェロス」に改称されました。 1973 "
-"年、「黒い大佐たち」の軍事政権に抗議するニコラオス・パパス艦長は、本駆逐艦を率いてイタリアに向かい、乗組員の一部と共に政治亡命を求めました。翌年に軍事政権が崩壊した後、乗組員はギリシャに帰国しました。1994"
-" 年、憲法と民主主義に対する海軍の献身の証として、本駆逐艦は「独裁に抵抗する博物館」に指定されました。"
+"<p>USS Charrette は Fletcher 級駆逐艦で、ボストンで建造されました。1943 年 5 "
+"月、本艦はアメリカ海軍に就役し、航空母艦の護衛や襲撃作戦に使用され、レイテ湾海戦に参加しました。1947 "
+"年、本艦は予備役に編入され、保管されました。</p><p class=\"p_spacing\"> </p><p>1959 "
+"年、アメリカの軍事援助計画の一環として本駆逐艦はギリシャに引き渡され、Velos と命名されました。ギリシャ海軍では、本艦は演習に参加し、1964 "
+"年から 1987 年にかけてのギリシャ・トルコ危機の際にも投入されました。1973 "
+"年、本駆逐艦の艦長ニコラオス・パパスは乗組員の一部と共に、軍事政権「黒い大佐たち」への抗議の意思を示すため、本艦をイタリアへ回航しました。そこで乗組員たちは政治亡命を申請しました。翌年、独裁政権の崩壊後、彼らはギリシャへ帰還しました。</p><p"
+" class=\"p_spacing\"> </p><p>1994 年、Velos "
+"は政治独裁との闘いの博物館という地位を得ました。これはギリシャ海軍の憲法と民主主義への忠誠を示すものです。今日、この博物館船はテッサロニキ市にあります。</p>"
 
 msgid "IDS_PWSD509_FULL"
 msgstr "Velos"
@@ -130402,10 +131183,11 @@ msgstr "Friesland"
 
 msgid "IDS_PWSD510_DESCR"
 msgstr ""
-"第二次世界大戦と東インド諸島の植民地反乱でオランダ海軍が被った多大な損害にも関わらず、新たな艦艇の設計プロセスは戦後すぐに開始されました。戦時中の経験から、オランダの専門家陣は、潜水艦が将来の紛争で主要な攻撃力の"
-" 1 つになることを示しました。このため、1949 年の対潜艦計画 (後のフリースラント級) "
-"には、改良された対潜兵装と対空兵装、および強力な推進システムが組み込まれました。1951 年から 1958 年にかけて本級の艦艇が 8 "
-"隻建造され、フリースラントがそのリードシップでした。"
+"<p>第二次世界大戦後、オランダ海軍は再建を必要としていました。財政難とオランダ領東インドでの反乱により、大規模な艦艇建造を展開することはできませんでしたが、1940"
+" 年代後半にはすでに新型駆逐艦の開発が始まっていました。その設計では、対潜防御に特別な注意が払われました。</p><p "
+"class=\"p_spacing\"> </p><p>1951 年から 1958 年にかけて、この型の駆逐艦が 8 "
+"隻建造されました。ネームシップは「フリースラント」と命名されました。同艦は 1951 年 12 "
+"月に起工され、強力な機関と強化された対空兵装を備えていました。</p>"
 
 msgid "IDS_PWSD510_FULL"
 msgstr "Friesland"
@@ -130421,11 +131203,13 @@ msgstr "Błyskawica B"
 
 msgid "IDS_PWSD517_DESCR"
 msgstr ""
-"作戦『北京』計画に基づき、ORP ブワスクヴィツァは同型艦 ORP グロムと共に 1939 年 9 "
-"月、イギリスへの突破に成功。北大西洋での作戦に備え現地で近代化改装を受けた。1940 "
-"年にはノルウェー作戦とダンケルク撤退作戦に参加。その後は大西洋での船団護衛や哨戒任務、軍隊輸送船の護衛に従事した。1944 "
-"年、ノルマンディー上陸作戦における支援任務中、ウーサン島沖海戦でドイツ駆逐艦部隊と交戦。戦後、新ポーランド政府に引き渡され、主砲及び対空兵装をソビエト製に換装する近代化改装を実施。1976"
-" 年 5 月、グディニャにて博物館艦として公開されている。"
+"<p>ポーランド駆逐艦ブウィスカヴィツァは、グロム級の 2 番艦として 1935 年 9 月に起工されました。</p><p "
+"class=\"p_spacing\"> </p><p>1939 "
+"年、本艦は姉妹艦とともにイギリスへ脱出し、そこで北大西洋での作戦に備えた改装を受けました。1940 "
+"年、ブウィスカヴィツァはノルウェー戦役とダンケルクからのイギリス軍撤退に参加しました。その後は大西洋での船団護衛および哨戒作戦に参加し、軍用輸送船を護衛しました。1944"
+" 年にはノルマンディー上陸作戦中の部隊を援護しながら、ウェサン島沖の戦いでドイツ駆逐艦と交戦しました。</p><p "
+"class=\"p_spacing\"> </p><p>1947 年、本艦は新ポーランド政府に引き渡されました。1976 年 5 "
+"月、ブウィスカヴィツァはグディニャ市で博物館船となりました。</p>"
 
 msgid "IDS_PWSD517_FULL"
 msgstr "Błyskawica B"
@@ -130441,9 +131225,11 @@ msgstr "Błyskawica '63"
 
 msgid "IDS_PWSD518_DESCR"
 msgstr ""
-"イギリスでポーランドの発注に基づき建造されたこの駆逐艦は、第二次世界大戦における最も栄えある軍艦の一隻となり、1947 "
-"年春には新生ポーランド政府へと引き渡されました。1951 年から 52 "
-"年にかけて、主砲および対空兵装をソ連製兵装に換装する近代化改装が実施されています。1960 年代、ブワスクヴィツァは海外親善訪問や演習に従事しました。"
+"<p>イギリスでポーランドの発注により建造された駆逐艦ブリスカヴィツァは、第二次世界大戦を代表する最も名高い艦艇の 1 隻となりました。1947 "
+"年春、本国艦隊は本艦を新たなポーランド政府へ引き渡しました。1951-52 "
+"年、ブリスカヴィツァはアップグレードを受け、その際に主砲と対空兵装がソ連製の兵装に換装されました。 </p><p "
+"class=\"p_spacing\"> </p><p>1960 年代、本艦は海外訪問や演習に参加し、1969 "
+"年には防空艦へ類別変更されました。1976 年 5 月、ブリスカヴィツァはグディニャ市で博物館船となりました。</p>"
 
 msgid "IDS_PWSD518_FULL"
 msgstr "Błyskawica '63"
@@ -130459,10 +131245,11 @@ msgstr "Jäger"
 
 msgid "IDS_PWSD519_DESCR"
 msgstr ""
-"1917 年、オーストリア＝ハンガリー帝国は嚮導駆逐艦を建造するプロジェクトに取り組み始めました。合計 8 隻の嚮導駆逐艦と 12 "
-"隻の駆逐艦の建造が計画されていました。設計草案は、ブローム・ウント・フォスとガンズ＝ダノビウスから提出されました。いくつかの計画案は、オーストリア＝ハンガリー海洋技術委員会によって開発されました。1917"
-" 年に提示された計画案の 1 つは、2,000 トンの魚雷艇の建造を目的としており、6 "
-"インチ主砲を搭載する予定でした。しかし、第一次世界大戦の終結とオーストリア＝ハンガリー帝国の崩壊により、これらの駆逐艦は建造されませんでした。それを具現化したのがこのイェーガーです。"
+"<p>1917 年、オーストリア・ハンガリーでは駆逐艦嚮導艦の計画検討が始まりました。合計で 8 隻の駆逐艦嚮導艦と 12 "
+"隻の新型駆逐艦を建造する予定でした。</p><p class=\"p_spacing\"> "
+"</p><p>競争にはドイツのブローム・ウント・フォス社とハンガリーのガンツ・ダヌビウス社が参加しました。海軍技術委員会も複数の計画を開発し、その中には"
+" 1917 年 10 月に提出された 2000 トン級の「Torpedofahrzeug」、すなわち「魚雷艦」も含まれていました。新型艦には 152 "
+"mm 主砲を搭載する予定でした。</p>"
 
 msgid "IDS_PWSD519_FULL"
 msgstr "Jäger"
@@ -130478,10 +131265,10 @@ msgstr "Jäger B"
 
 msgid "IDS_PWSD599_DESCR"
 msgstr ""
-"1917 年、オーストリア＝ハンガリー帝国は嚮導駆逐艦を建造するプロジェクトに取り組み始めました。合計 8 隻の嚮導駆逐艦と 12 "
-"隻の駆逐艦の建造が計画されていました。設計草案は、ブローム・ウント・フォスとガンズ＝ダノビウスから提出されました。いくつかの計画案は、オーストリア＝ハンガリー海洋技術委員会によって開発されました。1917"
-" 年に提示された計画案の 1 つは、2,000 トンの魚雷艇の建造を目的としており、6 "
-"インチ主砲を搭載する予定でした。しかし、第一次世界大戦の終結とオーストリア＝ハンガリー帝国の崩壊により、これらの駆逐艦は建造されませんでした。それを具現化したのがこのイェーガーです。"
+"<p>1917 年、オーストリア・ハンガリーでは駆逐艦嚮導艦の計画が検討され始めました。合計で 8 隻の嚮導艦と 12 "
+"隻の新型駆逐艦を建造する予定でした。</p><p class=\"p_spacing\"> </p><p>競争にはドイツの Blohm & Voss "
+"社とハンガリーの Ganz-Danubius 社が参加しました。海軍技術委員会もいくつかの案を開発し、その中には 1917 年 10 月に提出された "
+"2,000 トンの Torpedofahrzeug、つまり「魚雷艦」もありました。新艦には 152 mm 主砲を搭載する予定でした。</p>"
 
 msgid "IDS_PWSD599_FULL"
 msgstr "Jäger B"
@@ -130497,11 +131284,11 @@ msgstr "Småland"
 
 msgid "IDS_PWSD610_DESCR"
 msgstr ""
-"ハッランド級駆逐艦 2 番艦のスモーランドは、1951 年にイェーテボリのエリクスベルク造船所で起工され、1952 年 10 月に進水し、1956 年 "
-"1 "
-"月に就役しました。スウェーデン海軍司令官のストレンベク提督が、本駆逐艦の「名付け親」となりました。本艦は姉妹艦ハッランドと同じ駆逐艦戦隊で運用されました。本艦は"
-" 1979 年に退役し、1984 年 7 月に登録を抹消された後、1987 "
-"年に博物館船としてイェーテボリ海事センターに引き渡され、現在もこの地で展示されています。"
+"<p>ハッランド級の 2 番艦であるスモーランドは、1951 年にヨーテボリのエリクスベリ造船所で起工されました。新型駆逐艦は排水量が 1.5 "
+"倍に増加し、対空兵装と電波兵装が強化され、主砲も新型となっていた点が特徴でした。本艦の「名付け親」となったのは、スウェーデン海軍司令官ヘルゲ・ストレンベック提督でした。</p><p"
+" class=\"p_spacing\"> </p><p>スモーランドは姉妹艦ハッランドと同じ小艦隊で任務に就きました。1979 "
+"年に本艦は運用を停止し、1984 年 7 月に海軍から除籍されました。1987 "
+"年、本艦はヨーテボリの海事センターに引き渡され、博物館船となりました。</p>"
 
 msgid "IDS_PWSD610_FULL"
 msgstr "Småland"
@@ -130533,10 +131320,9 @@ msgstr "Ragnar"
 
 msgid "IDS_PWSD710_DESCR"
 msgstr ""
-"スウェーデン艦隊の主力戦術ユニットは、嚮導艦と複数の駆逐艦からなる部隊と定められていました。トレ・クロノール級軽巡洋艦が嚮導艦役を務めていましたが、1940"
-" 年代には、特別な戦隊嚮導艦の建造が検討されました。1947 年 3 月 21 日、基準排水量がそれぞれ 2,400 トン、3,000 トン、4,660"
-" トンの 3 種類の設計草案が検討用に提出されました。この 3 種類のうち最大であり、軽装甲かつ 152 mm 両用砲を連装砲架 2 "
-"基に装備する計画案を具現化したのが、ラグナルです。"
+"<p>スウェーデンの造船計画では、海軍の主要な戦術単位は、数隻の駆逐艦と嚮導艦からなる戦隊となる予定だった。この役割はしばらくの間トル・クロノル級巡洋艦が担っていたが、1940年代末には、この目的のための専用艦を建造する可能性が検討された。</p><p"
+" class=\"p_spacing\"> "
+"</p><p>1947年3月21日、基準排水量2,400トン、3,000トン、4,660トンの3つの概略設計案が提示された。3案のうち最大のものは軽装甲を有し、152mm両用砲の連装砲塔2基で武装していた。</p>"
 
 msgid "IDS_PWSD710_FULL"
 msgstr "Ragnar"
@@ -136216,6 +137002,9 @@ msgstr "宮殿"
 msgid "IDS_PZES310_HUANGDI_GOLD"
 msgstr "龍袍"
 
+msgid "IDS_PZES311_QINGDI_GOLD"
+msgstr "青帝"
+
 msgid "IDS_PZES400_WAAAGH"
 msgstr "Warhammer 40,000 — オルク"
 
@@ -137464,7 +138253,11 @@ msgid "IDS_PZSB559"
 msgstr "先軍"
 
 msgid "IDS_PZSB559_DESCR"
-msgstr "テスト用艦艇"
+msgstr ""
+"<p>1949 "
+"年、北朝鮮の内務省の海上警備部隊を基に、国防省の管轄下にある海軍が創設されました。その編成には、魚雷艇、アメリカ製および日本製の掃海艇、駆潜艇隊、その他の小型艦艇が含まれていました。掃海艇の一部は"
+" 1948-49 年に韓国からの反乱乗員とともに北朝鮮へ渡っています。</p><p class=\"p_spacing\"> "
+"</p><p>北朝鮮海軍の戦力は、大型艦艇によって補充される可能性もありました。第二次世界大戦終結後、ソ連は中国と朝鮮の同盟国に、日本製を含む捕獲した軍事装備を譲渡していたためです。そのため、将来的に取得しうる艦艇には、駆逐艦、巡洋艦、さらには戦艦さえ含まれる可能性がありました。</p>"
 
 msgid "IDS_PZSB559_FULL"
 msgstr "先軍"
@@ -137473,7 +138266,24 @@ msgid "IDS_PZSB559_NUMBER"
 msgstr "1"
 
 msgid "IDS_PZSB559_YEAR"
-msgstr "1944年"
+msgstr "1936"
+
+msgid "IDS_PZSB569"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_DESCR"
+msgstr ""
+"中国神話における青帝は東方を守護し、木の元素と関連しています。その姿は、伝説上の中国最初の皇帝である伏羲としばしば結び付けられます。伏羲は文化英雄であり、伝承によれば人々に狩猟と漁労を教えたとされています。</p><p"
+" class=\"p_spacing\"> </p><p>中国文化において緑色は、春の更新と自然の生命力を象徴します。"
+
+msgid "IDS_PZSB569_FULL"
+msgstr "青帝"
+
+msgid "IDS_PZSB569_NUMBER"
+msgstr "1"
+
+msgid "IDS_PZSB569_YEAR"
+msgstr "1944"
 
 msgid "IDS_PZSB610"
 msgstr "長征"
@@ -138383,6 +139193,9 @@ msgstr "152 mm/47 Mk.16 (砲塔)"
 msgid "IDS_PZUA813_ART_SONGUN"
 msgstr "380mm/52 SK C/34 連装砲塔 Drh LC/34"
 
+msgid "IDS_PZUA814_ART_QINGDI"
+msgstr "380 mm/52 SK C/34 (Drh LC/34 砲座)"
+
 msgid "IDS_PZUA900_D11_ART_STOCK"
 msgstr "127 mm/38 Mk.12 (Mk.38 砲座)"
 
@@ -138553,6 +139366,9 @@ msgstr "推力: 120,000 馬力"
 
 msgid "IDS_PZUE813_ENG_SONGUN"
 msgstr "推力: 163 026 馬力"
+
+msgid "IDS_PZUE814_ENG_QINGDI"
+msgstr "推力: 163,026 馬力"
 
 msgid "IDS_PZUE900_D11_ENG_STOCK"
 msgstr "推力: 70,000 馬力"
@@ -138758,6 +139574,9 @@ msgstr "赤帝"
 msgid "IDS_PZUH815_HULL_SONGUN"
 msgstr "先軍"
 
+msgid "IDS_PZUH816_HULL_QINGDI"
+msgstr "青帝"
+
 msgid "IDS_PZUH900_D11_HULL_STOCK"
 msgstr "昆明"
 
@@ -138956,6 +139775,9 @@ msgstr "Mk9"
 msgid "IDS_PZUS815_SUO_SONGUN"
 msgstr "Mk9"
 
+msgid "IDS_PZUS816_SUO_QINGDI"
+msgstr "Mk9"
+
 msgid "IDS_PZUS900_D11_SUO_STOCK"
 msgstr "Mk11 mod. 1"
 
@@ -139110,6 +139932,9 @@ msgid "IDS_PZUT807_TORP_CHIDI"
 msgstr "533 mm Mk XV"
 
 msgid "IDS_PZUT808_TORP_SONGUN"
+msgstr "G7a T1"
+
+msgid "IDS_PZUT809_TORP_QINGDI"
 msgstr "G7a T1"
 
 msgid "IDS_PZUT900_D11_TORP_STOCK"
@@ -139425,7 +140250,7 @@ msgstr ""
 msgid "IDS_RAGE_MODE_DESCRIPTION_MAIN_GUN_ACCURACY_AUTO"
 msgstr ""
 "<p>敵艦の所在エリアに主砲を命中させ、命中するごとに進捗を増加させます。</p><p class=\"p_spacing\"> "
-"</p><p>命中しなくなると、準備の進捗が減少し始めます。</p><p class=\"p_spacing\"> </p><p>進捗が 100% "
+"</p><p>命中を止めると、準備の進捗が減少し始めます。</p><p class=\"p_spacing\"> </p><p>進捗が 100% "
 "に達すると、戦闘命令が自動的に起動します。</p>"
 
 msgid "IDS_RAGE_MODE_DESCRIPTION_MAIN_GUN_ACCURACY_OVERRIDE_FOR_WEB"
@@ -139564,8 +140389,8 @@ msgstr ""
 
 msgid "IDS_RAGE_MODE_TRIGGER_DESCRIPTION_RIBBONACTIVATOR_AUTO"
 msgstr ""
-"<p>主砲を敵艦艇に命中させ、命中するごとに進捗を増加させます。</p><p class=\"p_spacing\"> "
-"</p><p>命中しなくなると、進捗が減少し始めます。</p><p class=\"p_spacing\"> </p><p>進捗が 100% "
+"<p>敵の艦艇に主砲を命中させ、命中するごとに進捗を増加させてください。</p><p class=\"p_spacing\"> "
+"</p><p>命中しなくなると、準備の進捗が減少し始めます。</p><p class=\"p_spacing\"> </p><p>進捗が 100% "
 "に達すると、戦闘命令が自動的に起動します。</p>"
 
 msgid "IDS_RAGE_MODE_TRIGGER_DESCRIPTION_RIBBONACTIVATOR_OVERRIDE_FOR_WEB"
@@ -140688,6 +141513,9 @@ msgstr "航空機損失"
 msgid "IDS_RECEIVED_AIRPLANES_KILLED_HINT"
 msgstr "この戦闘での航空機損失数"
 
+msgid "IDS_RECEIVED_AIRPLANES_KILLED_PATROL_AIRSUP"
+msgstr "航空機損失"
+
 msgid "IDS_RECEIVED_COLON"
 msgstr "補償 (取得):"
 
@@ -141461,9 +142289,6 @@ msgstr "Lesta プレミアムアカウント %(_amount)s"
 msgid "IDS_REWARDS_PL_WOWS_PREMIUM_TITLE"
 msgstr "MK プレミアムアカウント %(_amount)s"
 
-msgid "IDS_REWARDS_RECEIVED"
-msgstr "褒賞取得"
-
 msgid "IDS_REWARDS_SALTPETER_TITLE"
 msgstr "%(_amount)s ポータルチップ"
 
@@ -141584,6 +142409,12 @@ msgstr "精鋭艦長 EXP"
 msgid "IDS_REWARD_ELITE_CREW_BOOK_TITLE"
 msgstr "精鋭艦長教本"
 
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_DESCRIPTION"
+msgstr "旧正月の祝賀を記念したセット。"
+
+msgid "IDS_REWARD_EMOJIPACK_PCOP002_TITLE"
+msgstr "春節"
+
 msgid "IDS_REWARD_EVENTUM_10_TITLE"
 msgstr "夏のトークン"
 
@@ -141594,10 +142425,10 @@ msgid "IDS_REWARD_EVENTUM_2_TITLE"
 msgstr "新年証書"
 
 msgid "IDS_REWARD_EVENTUM_3_TITLE"
-msgstr "サイバートークン"
+msgstr "ヨーロッパトークン"
 
 msgid "IDS_REWARD_EVENTUM_4_TITLE"
-msgstr "古ルーシのジェトン"
+msgstr "紅包"
 
 msgid "IDS_REWARD_EVENTUM_5_TITLE"
 msgstr "地図の断片"
@@ -142945,51 +143776,57 @@ msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_TITLE_FULL"
-msgstr "プレミアム艦艇または永久迷彩"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "プレミアム艦艇"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "艦艇"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "Tier IX 艦艇"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "Tier IX"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久迷彩"
+msgstr "Tier VI–VIII 艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "迷彩"
+msgstr "Tier VI–VIII"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE"
-msgstr "春節"
+msgstr "紅のパゴダ"
 
 msgid "IDS_REWARD_LOOTBOX_PCL053_LUNARNY_FREE_TITLE_QUOTES"
-msgstr "「春節」"
+msgstr "「紅のパゴダ」"
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_COMMON_GROUP_TITLE_FULL"
 msgstr " "
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_TITLE_FULL"
-msgstr "プレミアム艦艇または永久迷彩"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "プレミアム艦艇"
-
-msgid ""
-"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
 msgstr "艦艇"
 
 msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "Tier IX 艦艇"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "Tier IX"
+
+msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
-msgstr "永久迷彩"
+msgstr "Tier VI–VIII 艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
-msgstr "迷彩"
+msgstr "Tier VI–VIII"
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr "月間プレミアム報酬コンテナ (スロット 1)"
+
+msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_SLOT_1_TITLE_FULL"
+msgstr "月間プレミアム報酬コンテナ"
 
 msgid "IDS_REWARD_LOOTBOX_PCL054_LUNARNY_PREM_TITLE"
 msgstr "赤い宮殿"
@@ -147562,11 +148399,11 @@ msgstr "早期アクセス艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
-msgstr "Tier VIII 艦艇"
+msgstr "超艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
-msgstr "Tier VIII"
+msgstr "超艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
@@ -147578,11 +148415,11 @@ msgstr "Tier IX"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
-msgstr "超艦艇"
+msgstr "Tier VIII 艦艇"
 
 msgid ""
 "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
-msgstr "超艦艇"
+msgstr "Tier VIII"
 
 msgid "IDS_REWARD_LOOTBOX_PCL240_EARLYACCESS_TITLE"
 msgstr "早期アクセス"
@@ -148099,6 +148936,168 @@ msgstr "大いなる家門の贈り物"
 
 msgid "IDS_REWARD_LOOTBOX_PCL254_SECRET_CITY_TITLE_QUOTES"
 msgstr "「大いなる家門の贈り物」"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr "ダブロン報酬コンテナ"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_TITLE_FULL"
+msgstr "コンテナ"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "コンテナ"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "-"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "コンテナ"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr "-"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "コンテナ"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr "-"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE"
+msgstr "貴重な積荷"
+
+msgid "IDS_REWARD_LOOTBOX_PCL255_DOUBLOON_1_TITLE_QUOTES"
+msgstr "貴重な積荷"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr "-"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_TITLE_FULL"
+msgstr "金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "10,000 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "-"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "1,000 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr "-"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "250 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE"
+msgstr "黄金の秘宝庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL256_DOUBLOON_2_TITLE_QUOTES"
+msgstr "黄金の秘宝庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_TITLE_FULL"
+msgstr "金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "50,000 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "2,500 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr " "
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "500 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_SLOT_1_TITLE_FULL"
+msgstr " "
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE"
+msgstr "黄金の宝庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL257_DOUBLOON_3_TITLE_QUOTES"
+msgstr "黄金の宝庫"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_COMMON_GROUP_TITLE_FULL"
+msgstr "・"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_TITLE_FULL"
+msgstr "金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_FULL"
+msgstr "500,000 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_1_TITLE_SHORT"
+msgstr "・"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_FULL"
+msgstr "15,000 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_2_TITLE_SHORT"
+msgstr "・"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_FULL"
+msgstr "1,500 金"
+
+msgid ""
+"IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_0_VALUABLE_GROUP_3_TITLE_SHORT"
+msgstr "・"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_COMMON_GROUP_TITLE_FULL"
+msgstr "・"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_SLOT_1_TITLE_FULL"
+msgstr "・"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE"
+msgstr "黄金の山々"
+
+msgid "IDS_REWARD_LOOTBOX_PCL258_DOUBLOON_4_TITLE_QUOTES"
+msgstr "黄金の山々"
 
 msgid "IDS_REWARD_MAP_UNLOCK_DESCRIPTION"
 msgstr "マップ「終末の港湾」へのバトルアクセス。"
@@ -149290,6 +150289,9 @@ msgstr "ロケット弾"
 msgid "IDS_ROCKETS_AIRSUP"
 msgstr "ロケット弾"
 
+msgid "IDS_ROCKETS_PATROL_AIRSUP"
+msgstr "ロケット弾"
+
 msgid "IDS_ROCKETS_RELEASED"
 msgstr "ロケット弾の発射数"
 
@@ -149373,10 +150375,6 @@ msgstr "操舵装置装甲"
 
 msgid "IDS_RUDDERTOP"
 msgstr "操舵装置甲板"
-
-msgid "IDS_RULES_DESCRIPTION_DIVIDED_SHIP_RESTRICTIONS"
-msgstr ""
-"このモードはシーズン中に 2 回開催されます: 1 回目は Tier IX–X 艦艇、2 回目は Tier VIII–IX 艦艇が対象です。"
 
 msgid "IDS_RUMBLE"
 msgstr "ランブル"
@@ -149707,6 +150705,9 @@ msgid "IDS_SAVE_CHANGES_QUESTION"
 msgstr "変更を保存しますか?"
 
 msgid "IDS_SAVE_DOGTAG"
+msgstr "保存"
+
+msgid "IDS_SAVE_EMOJI"
 msgstr "保存"
 
 msgid "IDS_SAVE_PASSWORD"
@@ -150211,7 +151212,7 @@ msgid "IDS_SCENARIO_TARGET_DESCRIPTION"
 msgstr "キーエリアを占領し、敵艦艇を撃沈して、敵チームより先にポイントを稼げ"
 
 msgid "IDS_SCENARIO_TASKS_TAB"
-msgstr "任務"
+msgstr "戦闘の特徴"
 
 msgid "IDS_SCENARIO_TRIALS_TEST"
 msgstr "チューニングシナリオ"
@@ -153780,6 +154781,12 @@ msgstr "爆弾の種別"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_BOMB_PIERCING_HE"
 msgstr "装甲貫通力"
 
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_DEPTHCHARGE"
+msgstr "爆雷空襲"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_DAMAGE_HE"
+msgstr "HE 爆弾空襲"
+
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_GROUPS"
 msgstr "飛行機隊"
 
@@ -153807,20 +154814,23 @@ msgstr "準備時間"
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SMOKE_PARAMS_TITLE"
 msgstr "ショートバースト発煙装置"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
 msgstr "爆雷 (DC)"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
+msgstr "通常爆弾 (HE)"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "迎撃機"
 
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "通常爆弾 (HE)"
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "哨戒爆撃機 (HE)"
+
+msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "哨戒攻撃機 (HE)"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "随伴着弾観測機"
-
-msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "機雷原"
 
 msgid "IDS_SHIP_PARAM_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "煙幕展張機"
@@ -154120,6 +155130,12 @@ msgstr "爆雷"
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BLOW_TIME"
 msgstr "爆発までの時間"
 
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_BURN_PROB"
+msgstr "目標への火災発生率"
+
+msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "浸水を引き起こす確率"
+
 msgid "IDS_SHIP_PARAM_DEPTH_CHARGE_GUNS_COUNT"
 msgstr "対潜兵器"
 
@@ -154375,6 +155391,9 @@ msgstr "機雷の搭載数"
 msgid "IDS_SHIP_PARAM_MINES_DAMAGE"
 msgstr "機雷の最大ダメージ"
 
+msgid "IDS_SHIP_PARAM_MINES_FLOOD_PROB"
+msgstr "浸水を引き起こす確率"
+
 msgid "IDS_SHIP_PARAM_MISSILES_ALPHA_CHARGES"
 msgstr "自律誘導型ミサイル"
 
@@ -154544,7 +155563,7 @@ msgid "IDS_SHIP_PARAM_PRIORITY_SECTOR"
 msgstr "優先セクター"
 
 msgid "IDS_SHIP_PARAM_PTZDAMAGEPROB"
-msgstr "対水雷防御: ダメージ軽減"
+msgstr "対水雷防御"
 
 msgid "IDS_SHIP_PARAM_PTZFLOODPROB"
 msgstr "対水雷防御: 浸水発生率低減"
@@ -154810,6 +155829,9 @@ msgstr "魚雷の安全距離"
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_DAMAGE"
 msgstr "魚雷最大ダメージ"
 
+msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_FLOOD_PROB"
+msgstr "浸水を引き起こす確率"
+
 msgid "IDS_SHIP_PARAM_SQUADRON_TORPEDO_SPEED"
 msgstr "航空魚雷の雷速"
 
@@ -154923,6 +155945,9 @@ msgstr "最大深度では発射不可"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_DRUM_SHOT_DELAY"
 msgstr "魚雷 1 本の装填時間"
+
+msgid "IDS_SHIP_PARAM_TORPEDO_FLOOD_PROB"
+msgstr "浸水を引き起こす確率"
 
 msgid "IDS_SHIP_PARAM_TORPEDO_GUN"
 msgstr "魚雷発射管"
@@ -155260,9 +156285,6 @@ msgstr "艦艇の研究が可能です"
 msgid "IDS_SHIP_RENT_CREW_HINT"
 msgstr "艦長レンタル: %(_timeLeft)s"
 
-msgid "IDS_SHIP_RENT_TIME_IS_UP_TOOLTIP"
-msgstr "この艦艇は戦闘から離脱した後、またはステータスを「準備中」に設定した場合にアカウントから削除されます"
-
 msgid "IDS_SHIP_RENT_UNTIL_ZERO"
 msgstr "艦艇のレンタル期限が迫っています"
 
@@ -155451,8 +156473,8 @@ msgstr "万能型"
 
 msgid "IDS_SHIP_ROLE_DD_UNIVERSAL_DESC"
 msgstr ""
-"<p>これらの艦艇は主砲と魚雷が同等の効果を発揮します。</p><p class=\"p_spacing\"> "
-"</p><p>最も効果的な魚雷攻撃を仕掛けるため、側面から敵を迂回せよ。主砲の火力で味方を援護せよ。エリアを占領し、強化を確保し、戦場の他の重要地点を奪い合え。味方のために偵察を実施せよ。</p>"
+"<p>これらの艦艇は主砲と魚雷のどちらも同等に効果的です。</p><p class=\"p_spacing\"> "
+"</p><p>最も効果的な魚雷攻撃を仕掛けるため、側面から敵を迂回せよ。主砲の火力で味方を援護せよ。キーエリアを占領し、強化を確保し、戦場の他の重要地点を奪い合え。味方のために偵察を実施せよ。</p>"
 
 msgid "IDS_SHIP_ROLE_DETAILED_COLON"
 msgstr "あなたの役割:"
@@ -155611,12 +156633,6 @@ msgstr "爆雷"
 
 msgid "IDS_SHOOT_DEPTH_CHARGES_PREF_TOOLTIP_DESCRIPTION"
 msgstr "爆雷を投下します。"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE"
-msgstr "対空弾幕"
-
-msgid "IDS_SHOOT_MANUAL_AIR_DEFENSE_PREF_TOOLTIP_DESCRIPTION"
-msgstr "対空弾幕を起動します。"
 
 msgid "IDS_SHOOT_SHIFT_BONUS_CHANGED"
 msgstr "スキル「偽情報工作員」が発動しました"
@@ -156091,7 +157107,7 @@ msgid "IDS_SKILL_DESC_DEFENCE_UW"
 msgstr " "
 
 msgid "IDS_SKILL_DESC_DEFENSE_CRIT_PROBABILITY"
-msgstr "主砲、中口径砲、魚雷発射管、操舵装置、主機の機能停止の発生率を低減。"
+msgstr "主砲塔と中口径砲塔、魚雷発射管、ソナー、舵取機、エンジンの故障率が低下します。"
 
 msgid "IDS_SKILL_DESC_DEFENSE_HP"
 msgstr " "
@@ -157215,6 +158231,9 @@ msgstr "Fredrik Henrik af Chapman"
 
 msgid "IDS_SOUND_MOD_HANDZO"
 msgstr "结城ギョクロ"
+
+msgid "IDS_SOUND_MOD_HARALD_LEGEND"
+msgstr "Harald Hardråde"
 
 msgid "IDS_SOUND_MOD_HIGHSCHOOLFLEET_AKENO_MASHIRO"
 msgstr "HSF 岬明乃"
@@ -158442,8 +159461,8 @@ msgstr "現在、中隊を呼び戻すことはできません"
 msgid "IDS_SQUADRON_CANT_SWITCH_TO_SHIP"
 msgstr "現在、空母に戻ることはできません"
 
-msgid "IDS_SQUADRON_SUPPORT"
-msgstr "支援中隊"
+msgid "IDS_SQUADRON_TARGET_ALERT"
+msgstr "哨戒飛行中隊の照準下"
 
 msgid "IDS_SSCASEMATE"
 msgstr "装甲板"
@@ -158565,6 +159584,9 @@ msgstr "自艦にアップグレードを 1 個以上搭載して 1 戦に参加
 msgid "IDS_SSE_CONDITIONS_BATTLE_WITH_MODERNIZATION_SHORT"
 msgstr "アップグレードを搭載して 1 戦に参加する"
 
+msgid "IDS_SSE_CONDITIONS_CAMOBOOST_USED_HEADER"
+msgstr "戦闘でエコノミーボーナスを使用する"
+
 msgid "IDS_SSE_CONDITIONS_COMPLETE_CHAIN_SHORT"
 msgstr "チェーンを達成する"
 
@@ -158625,6 +159647,18 @@ msgstr "リボンを取得する"
 msgid "IDS_SSE_CONDITIONS_GO_INTO_BATTLE_SHORT"
 msgstr "戦闘に参加する"
 
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CREW"
+msgstr "艦長"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_CURRENCY"
+msgstr "リソース"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_LOOTBOX"
+msgstr "コンテナ"
+
+msgid "IDS_SSE_CONDITIONS_INFOTIP_TITLE_SHIP"
+msgstr "艦艇"
+
 msgid "IDS_SSE_CONDITIONS_IN_DIVISION_MEMBER_TYPE_ANY"
 msgstr " (港で編成した分艦隊でプレイして)"
 
@@ -158646,11 +159680,20 @@ msgstr "自分の艦艇に迷彩を設定する"
 msgid "IDS_SSE_CONDITIONS_IS_CLAN_APPLY"
 msgstr "クランに加入する"
 
+msgid "IDS_SSE_CONDITIONS_IS_CREW_RECEIVED_HEADER"
+msgstr "艦長を獲得する"
+
 msgid "IDS_SSE_CONDITIONS_IS_DECAL_INSTALLED"
 msgstr "デカールを艦艇に装着せよ"
 
+msgid "IDS_SSE_CONDITIONS_IS_DECAL_RECEIVED_HEADER"
+msgstr "デカールを獲得する"
+
 msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_INSTALLED"
 msgstr "艦艇にエコノミーボーナスを搭載する"
+
+msgid "IDS_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_HEADER"
+msgstr "エコノミーボーナスを獲得する"
 
 msgid "IDS_SSE_CONDITIONS_IS_FREE_XP_EXPLORE"
 msgstr "フリー EXP で艦艇またはモジュールを研究する"
@@ -158658,8 +159701,32 @@ msgstr "フリー EXP で艦艇またはモジュールを研究する"
 msgid "IDS_SSE_CONDITIONS_IS_INVOICE_SELL"
 msgstr "合計 %(count)s 銀のアイテムを売却する"
 
+msgid "IDS_SSE_CONDITIONS_IS_LOOTBOX_OPEN_HEADER"
+msgstr "コンテナを開ける"
+
 msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_INSTALLED"
 msgstr "艦艇にアップグレードを搭載する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_HEADER"
+msgstr "アップグレードを獲得する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_HEADER"
+msgstr "リソースを獲得・消費する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_MULTI"
+msgstr "リストから任意のリソースを %(count)s ユニット獲得する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_RECEIVED_SINGLE"
+msgstr "リソースを獲得:"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_HEADER"
+msgstr "リソースを入手・消費する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_MULTI"
+msgstr "リスト内の任意のリソースを %(count)s 消費する"
+
+msgid "IDS_SSE_CONDITIONS_IS_MONEY_SPENT_SINGLE"
+msgstr "リソースを消費:"
 
 msgid "IDS_SSE_CONDITIONS_IS_MY_CREW_SKILL_LEARNED"
 msgstr "艦長スキルを 1 つ習得する"
@@ -158670,8 +159737,29 @@ msgstr " (%(level)s %(nation)s%(shipClass)sにて)"
 msgid "IDS_SSE_CONDITIONS_IS_MY_SHIP_UPGRADEABLE"
 msgstr " (研究可能な %(level)s %(nation)s%(shipClass)sにて)"
 
+msgid "IDS_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_HEADER"
+msgstr "迷彩を入手する"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_SINGLE"
+msgstr "艦艇を研究する"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_EXPLORED_HEADER"
+msgstr "艦艇を研究する"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_SINGLE"
+msgstr "艦艇を入手:"
+
+msgid "IDS_SSE_CONDITIONS_IS_SHIP_RECEIVED_HEADER"
+msgstr "艦艇を入手する"
+
 msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_INSTALLED"
 msgstr "艦艇に信号旗を搭載する"
+
+msgid "IDS_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_HEADER"
+msgstr "信号旗を入手する"
+
+msgid "IDS_SSE_CONDITIONS_IS_SLOT_RECEIVED_HEADER"
+msgstr "空きスロットを入手する"
 
 msgid "IDS_SSE_CONDITIONS_KILL_SHIP_BY_ALL_MISSILES"
 msgstr "艦載ミサイル"
@@ -158780,6 +159868,9 @@ msgstr "%(level)s %(nation)s%(shipClass)sに浸水を引き起こす"
 
 msgid "IDS_SSE_CONDITIONS_SHIP_START_FLOOD_SHORT"
 msgstr "浸水を引き起こす"
+
+msgid "IDS_SSE_CONDITIONS_SIGNALS_USED_HEADER"
+msgstr "戦闘で信号旗を使用する"
 
 msgid "IDS_SSE_CONDITIONS_SPOT_PLANES_SHORT"
 msgstr "敵機を最初に発見する"
@@ -159194,6 +160285,9 @@ msgstr "全プレイヤーが利用可能な戦闘任務とパーソナル任務
 
 msgid "IDS_SSE_TAG_INFO_REFRESHABLE"
 msgstr "定期更新される戦闘任務です。"
+
+msgid "IDS_SSE_TASKS"
+msgstr "優先任務"
 
 msgid "IDS_SSE_TASK_RESTRICTIONS"
 msgstr "達成要件"
@@ -159665,6 +160759,9 @@ msgstr "行動を選択して任務群の達成を開始"
 msgid "IDS_STRATEGIC_ACTIONS_TASK"
 msgstr "任務"
 
+msgid "IDS_STRATEGIC_ACTIONS_TASKS"
+msgstr "戦略オペレーション"
+
 msgid "IDS_STRATEGIC_ACTIONS_TASK_CURRENT"
 msgstr "現在の任務"
 
@@ -159718,9 +160815,6 @@ msgstr "達成に対して"
 
 msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_POINTS_SINGLE"
 msgstr "条件達成に対して"
-
-msgid "IDS_STRATEGIC_ACTIONS_TERRITORY_TASKS_TOOLTIP_TITLE_SECONDARY"
-msgstr "ポイント取得"
 
 msgid "IDS_STRATEGIC_ACTIONS_TOOLTIP_TILL_NEXT_REWARD"
 msgstr "次の褒賞まで:"
@@ -159958,6 +161052,9 @@ msgstr "このセクションを利用可能: %(timeLeft)s"
 
 msgid "IDS_SUBST_NTH_RANKED_SEASON_STARTS_IN"
 msgstr "シーズン %(_seasonId)s 開始まで: %(_timeTillStart)s"
+
+msgid "IDS_SUBST_QUESTS_TIMER_TILL_END"
+msgstr "イベント終了まで: %(_timeLeft)s"
 
 msgid "IDS_SUBST_RANKED_SEASON_ENDS_IN"
 msgstr "シーズン終了まで: %(_timeLeft)s"
@@ -160213,10 +161310,10 @@ msgid "IDS_SUSPENDED_PLAYER_NAME"
 msgstr "削除済みアカウント"
 
 msgid "IDS_SVP_NOMINATION"
-msgstr "最佳敗者"
+msgstr "SVP"
 
 msgid "IDS_SVP_NOMINATION_DESC"
-msgstr "自分のチームで最も多くの基本EＸＰを稼いだ"
+msgstr "自分のチームで最も多くの基本 EXP を稼いだ"
 
 msgid "IDS_SWAP_SPAWN"
 msgstr "スタート位置変更"
@@ -160449,6 +161546,24 @@ msgstr "艦艇撃沈数"
 msgid "IDS_SYS_MSG_BATTLE_STATS_TAKEN_TILL_BATTLE"
 msgstr "この戦闘で取得"
 
+msgid "IDS_SYS_MSG_BETTING_CLAIMED"
+msgstr "チャレンジ達成の褒賞"
+
+msgid "IDS_SYS_MSG_BETTING_COMPLETED"
+msgstr "トライアル達成"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED"
+msgstr "トライアルの条件を満たしていません"
+
+msgid "IDS_SYS_MSG_BETTING_FAILED_DESCRIPTION"
+msgstr "トライアルの挑戦回数がなくなりました"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED"
+msgstr "トライアルの挑戦が終了しました"
+
+msgid "IDS_SYS_MSG_BETTING_SKIPPED_DESCRIPTION"
+msgstr "トライアルの進捗がリセットされました"
+
 msgid "IDS_SYS_MSG_BET_CANCELED"
 msgstr "入札のキャンセル完了"
 
@@ -160469,6 +161584,9 @@ msgstr "購入"
 
 msgid "IDS_SYS_MSG_BOUGHT_BARRACKS_SPACE"
 msgstr "リザーブ部屋の購入完了"
+
+msgid "IDS_SYS_MSG_BOUGHT_BETTING"
+msgstr "トライアルを購入しました"
 
 msgid "IDS_SYS_MSG_BOUGHT_BP_POINTS"
 msgstr "BATTLE PASS ポイント購入完了"
@@ -160515,6 +161633,9 @@ msgstr "精鋭艦長 EXP 購入完了"
 msgid "IDS_SYS_MSG_BOUGHT_ELITE_CREW_BOOK"
 msgstr "精鋭艦長教本購入完了"
 
+msgid "IDS_SYS_MSG_BOUGHT_EMOJI_PACK"
+msgstr "リアクションセットを購入しました"
+
 msgid "IDS_SYS_MSG_BOUGHT_ENSIGN"
 msgstr "旗の購入完了"
 
@@ -160528,7 +161649,7 @@ msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_2"
 msgstr "新年証書の購入完了"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_3"
-msgstr "サイバートークンを購入しました"
+msgstr "ヨーロッパトークンを購入しました"
 
 msgid "IDS_SYS_MSG_BOUGHT_EVENTUM_4"
 msgstr "古ルーシのジェトンが購入されました"
@@ -160792,7 +161913,7 @@ msgid "IDS_SYS_MSG_DENUNCIATIONS_ACCEPTED"
 msgstr "あなたの通報の送信完了!"
 
 msgid "IDS_SYS_MSG_DIGEST_SCREEN"
-msgstr "おかえりなさい!"
+msgstr "ダイジェスト"
 
 msgid "IDS_SYS_MSG_DISMISSED_DIVISION"
 msgstr "分艦隊の解散完了"
@@ -160960,12 +162081,6 @@ msgstr "イベント「ルコモリエ防衛」のレベルをクリアしまし
 msgid "IDS_SYS_MSG_META_EVENT_THRESHOLD_REWARD"
 msgstr "イベント「ルコモリエ防衛」の褒賞"
 
-msgid "IDS_SYS_MSG_NEWBIE_PROGRESSION_REWARDED"
-msgstr "海軍課程を修了"
-
-msgid "IDS_SYS_MSG_NEWBIE_QUEST_REWARDED"
-msgstr "海軍課程の任務を達成しました"
-
 msgid "IDS_SYS_MSG_NEW_BATTLEPASS_LEVEL_REACHED"
 msgstr "新たな PASS レベルのアンロック完了"
 
@@ -161020,6 +162135,18 @@ msgstr "ニュース"
 msgid "IDS_SYS_MSG_PROMO_SCREEN_NOT_AVAILABLE"
 msgstr "ニュースなし"
 
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_DEFAULT"
+msgstr "海軍課程のレベルをクリアしました"
+
+msgid "IDS_SYS_MSG_QUESTS_PROGRESSION_REWARDED_EVENT"
+msgstr "イベント「%(_title)s」のレベルをクリアしました"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_DEFAULT"
+msgstr "海軍課程の任務を達成しました"
+
+msgid "IDS_SYS_MSG_QUEST_REWARDED_EVENT"
+msgstr "戦闘任務の達成褒賞を獲得しました"
+
 msgid "IDS_SYS_MSG_RANK_REMAINING_REWARDS"
 msgstr "完了したリーグの褒賞"
 
@@ -161037,6 +162164,9 @@ msgstr "コレクション取得"
 
 msgid "IDS_SYS_MSG_RECEIVED_BARRACKS_SPACE"
 msgstr "リザーブ部屋を取得"
+
+msgid "IDS_SYS_MSG_RECEIVED_BETTING"
+msgstr "トライアルを獲得しました"
 
 msgid "IDS_SYS_MSG_RECEIVED_BP_POINTS"
 msgstr "BATTLE PASS ポイントを取得"
@@ -161086,6 +162216,9 @@ msgstr "精鋭艦長 EXP 取得"
 msgid "IDS_SYS_MSG_RECEIVED_ELITE_CREW_BOOK"
 msgstr "精鋭艦長教本取得"
 
+msgid "IDS_SYS_MSG_RECEIVED_EMOJI_PACK"
+msgstr "リアクションセットを獲得しました"
+
 msgid "IDS_SYS_MSG_RECEIVED_ENSIGN"
 msgstr "旗を取得"
 
@@ -161099,7 +162232,7 @@ msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_2"
 msgstr "新年証書を取得"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_3"
-msgstr "サイバートークンを受け取りしました"
+msgstr "ヨーロッパ・トークンを取得"
 
 msgid "IDS_SYS_MSG_RECEIVED_EVENTUM_4"
 msgstr "古ルーシのジェトンが受領されました"
@@ -161394,6 +162527,9 @@ msgstr "船倉から褒賞を獲得しました"
 msgid "IDS_SYS_MSG_SOLD"
 msgstr "売却"
 
+msgid "IDS_SYS_MSG_SOLD_BETTING"
+msgstr "チャレンジの売却完了"
+
 msgid "IDS_SYS_MSG_SOLD_CAMOBOOST"
 msgstr "エコノミーボーナスの売却完了"
 
@@ -161523,6 +162659,12 @@ msgstr "「Waffenträger: Isolation」イベントのレベルを達成しまし
 msgid "IDS_SYS_MSG_WAFFENTRAGER_THRESHOLD_REWARDS"
 msgstr "「Waffenträger: Isolation」イベントの褒賞"
 
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_DESCRIPTION"
+msgstr "エラーが発生しました。後でもう一度お試しください。"
+
+msgid "IDS_SYS_MSG_WEB_BROWSER_ERROR_COMMON_HEADER"
+msgstr "エラー"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF"
 msgstr "倉庫が削除されました"
 
@@ -161580,6 +162722,9 @@ msgstr "精鋭艦長 EXP が削除されました"
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ELITE_CREW_BOOK"
 msgstr "精鋭艦長教本が削除されました"
 
+msgid "IDS_SYS_MSG_WRITTEN_OFF_EMOJI_PACK"
+msgstr "リアクション・パックが削除されました"
+
 msgid "IDS_SYS_MSG_WRITTEN_OFF_ENSIGN"
 msgstr "旗が削除されました"
 
@@ -161593,7 +162738,7 @@ msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_2"
 msgstr "新年証書が削除されました"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_3"
-msgstr "サイバージェトンが削除ました"
+msgstr "ヨーロッパ・トークンが削除されました"
 
 msgid "IDS_SYS_MSG_WRITTEN_OFF_EVENTUM_4"
 msgstr "古代ロシアの古ルーシのジェトンが償却されました"
@@ -161855,6 +163000,9 @@ msgstr "機雷の被雷数と被ダメージ"
 
 msgid "IDS_TAKEN_OTHER_HINT"
 msgstr "火災、浸水、体当たりによる被ダメージ"
+
+msgid "IDS_TAKEN_PATROL_AIRSUP_HINT"
+msgstr "哨戒飛行中隊による被ダメージ"
 
 msgid "IDS_TAKEN_ROCKETS_HINT"
 msgstr "ロケット弾の被弾数と被ダメージ"
@@ -162159,6 +163307,12 @@ msgstr ""
 "<p>主砲、中口径砲または副砲で敵艦艇に命中弾を 200 発与えると、1 戦闘につき 1 回発動します。</p><p "
 "class=\"p_spacing\"> </p><p>3 種類の兵装による命中弾の合計数がカウントされます。</p>"
 
+msgid "IDS_TALENT_PWW010_DAMAGE_27"
+msgstr "バースト射撃マスター"
+
+msgid "IDS_TALENT_PWW010_DAMAGE_27_DESCRIPTION"
+msgstr "艦艇でバースト射撃が使用可能な場合、2,000,000 の潜在ダメージを受けると戦闘中に 1 回発動します。"
+
 msgid "IDS_TALENT_PWW010_RIBBONS_11"
 msgstr "雷装専門家"
 
@@ -162170,6 +163324,24 @@ msgstr "対空兵装専門家"
 
 msgid "IDS_TALENT_PWW010_RIBBONS_16_DESCRIPTION"
 msgstr "敵機を 20 機撃墜することで各戦で 1 回発動。"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23"
+msgstr "戦闘熱"
+
+msgid "IDS_TALENT_PWW013_DAMAGE_23_DESCRIPTION"
+msgstr "主砲で 85,000 ダメージを与えると、戦闘中に 2 回発動します。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10"
+msgstr "戦闘報酬"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_10_DESCRIPTION"
+msgstr "「撃沈」または「撃沈への貢献」のリボンを 3 枚獲得すると、戦闘中に 1 回発動します。"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26"
+msgstr "熟練パイロット"
+
+msgid "IDS_TALENT_PWW013_RIBBONS_26_DESCRIPTION"
+msgstr "「火災」リボンを 12 枚獲得し、かつ艦艇が航空攻撃 (HE) を使用可能な場合、戦闘中に 1 回発動します。"
 
 msgid "IDS_TALENT_PXW172_DAMAGE_8_20_21"
 msgstr "気力充実"
@@ -162337,10 +163509,19 @@ msgid "IDS_TASK_UNSUITABLE_BATTLE"
 msgstr "適合する戦闘タイプを選択"
 
 msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP"
-msgstr "適切な戦闘タイプと艦艇を選択"
+msgstr "適切な戦闘タイプと艦艇を選択してください"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_AND_SHIP_IN_BATTLE"
+msgstr "選択した艦艇では、この戦闘タイプで達成できません"
+
+msgid "IDS_TASK_UNSUITABLE_BATTLE_IN_BATTLE"
+msgstr "この戦闘タイプでは達成できません"
 
 msgid "IDS_TASK_UNSUITABLE_SHIP"
 msgstr "適合する艦艇を選択"
+
+msgid "IDS_TASK_UNSUITABLE_SHIP_IN_BATTLE"
+msgstr "選択した艦艇では達成できません"
 
 msgid "IDS_TASK_UPPER"
 msgstr "任務"
@@ -162388,7 +163569,7 @@ msgid "IDS_TEAM_STRUCTURE"
 msgstr "チームメンバー"
 
 msgid "IDS_TEAM_TASKS"
-msgstr "任務"
+msgstr "戦闘の特徴"
 
 msgid "IDS_TELEGRAPH_ANGLE_0"
 msgstr "0"
@@ -164298,20 +165479,23 @@ msgstr "比較用の艦艇を追加"
 msgid "IDS_TOOLTIP_AIR_DEFENSE"
 msgstr "航空攻撃に対する防御能力を示すパラメータ"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DEPTHCHARGE"
-msgstr "中隊"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_DEPTHCHARGE"
+msgstr "飛行中隊"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_DAMAGE_HE"
+msgstr "飛行中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_FIGHTER"
 msgstr "支援中隊"
 
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_HE"
-msgstr "中隊"
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_DIVE_HE"
+msgstr "哨戒飛行中隊"
+
+msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_PATROL_FIGHTER_HE"
+msgstr "哨戒飛行中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SCOUT"
 msgstr "支援中隊"
-
-msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SEAMINE"
-msgstr "中隊"
 
 msgid "IDS_TOOLTIP_AIR_SUPPORT_SQUADRONS_SMOKE"
 msgstr "支援中隊"
@@ -164552,6 +165736,12 @@ msgstr "艦艇の対潜能力を示すパラメータ"
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_BLOW_TIME"
 msgstr "爆雷が自動的に爆発するまでの時間"
 
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_BURN_PROB"
+msgstr "命中時に敵艦を炎上させる確率。"
+
+msgid "IDS_TOOLTIP_DEPTH_CHARGE_FLOOD_PROB"
+msgstr "命中時に敵艦に浸水を発生させる確率。"
+
 msgid "IDS_TOOLTIP_DEPTH_CHARGE_MAX_BOMB_DAMAGE"
 msgstr "爆雷の最大ダメージ"
 
@@ -164750,7 +165940,7 @@ msgid "IDS_TOOLTIP_PROFILE"
 msgstr "戦績と実績の全期間にわたる概要です。"
 
 msgid "IDS_TOOLTIP_PTZDAMAGEPROB"
-msgstr "魚雷を対水雷防御装備に被雷した際にダメージを軽減します"
+msgstr "艦艇の中央部に位置します。防御区画に命中した魚雷は与えるダメージが減少し、浸水を発生させる確率も低下します。"
 
 msgid "IDS_TOOLTIP_PTZFLOODPROB"
 msgstr "魚雷を対水雷防御装備に被雷した際に浸水発生率を低減します"
@@ -166578,8 +167768,8 @@ msgstr "褒賞を含むコンテナを各日 3 個まで入手可能です。"
 msgid "IDS_UNLOCKS_7"
 msgstr "価値あるアイテムを武器庫で新たに購入しましょう。"
 
-msgid "IDS_UNLOCKS_9"
-msgstr "戦闘任務を達成して価値ある褒賞を獲得しましょう。"
+msgid "IDS_UNLOCKS_908"
+msgstr "戦闘任務を達成して、価値ある褒賞を獲得しましょう。"
 
 msgid "IDS_UNLOCKS_DESCRIPTION_11"
 msgstr ""
@@ -166710,10 +167900,10 @@ msgstr ""
 "</p><p>武器庫では、金、プレミアムアカウント、そしてその他のプレミアムショップのアイテムを購入できます。</p><p "
 "class=\"p_spacing\"> </p><p>武器庫に移動するには、同じ名前のタブをクリックします。</p>"
 
-msgid "IDS_UNLOCKS_DESCRIPTION_9"
+msgid "IDS_UNLOCKS_DESCRIPTION_908"
 msgstr ""
-"<p>戦闘任務を遂行して、貴重な褒賞を獲得しましょう。</p><p class=\"p_spacing\"> "
-"</p><p>利用可能な任務のリストを表示するには、「イベント」タブから「戦闘任務」に移動してください。</p>"
+"<p>戦闘任務を達成して、価値ある褒賞を獲得しましょう。</p><p class=\"p_spacing\"> "
+"</p><p>利用可能な任務の一覧を表示するには、「アクティビティ」タブを開き、次に「戦闘任務」へ移動してください。</p>"
 
 msgid "IDS_UNLOCKS_LEVEL_UP_11"
 msgstr "<body><h3>艦艇エコノミーボーナス</h3><br/>がアンロックされました</body>"
@@ -166766,8 +167956,8 @@ msgstr "<body><h3>コンテナ</h3><br/>がアンロックされました</body>
 msgid "IDS_UNLOCKS_LEVEL_UP_7"
 msgstr "<body><h3>武器庫</h3><br/>がアンロックされました</body>"
 
-msgid "IDS_UNLOCKS_LEVEL_UP_9"
-msgstr "<body>戦闘任務<br/><h3>が利用可能になりました</h3></body>"
+msgid "IDS_UNLOCKS_LEVEL_UP_908"
+msgstr "<body><h3>戦闘任務</h3><br/>がアンロックされました</body>"
 
 msgid "IDS_UNLOCKS_TITLE_11"
 msgstr "エコノミーボーナス"
@@ -166820,7 +168010,7 @@ msgstr "コンテナ"
 msgid "IDS_UNLOCKS_TITLE_7"
 msgstr "武器庫"
 
-msgid "IDS_UNLOCKS_TITLE_9"
+msgid "IDS_UNLOCKS_TITLE_908"
 msgstr "戦闘任務"
 
 msgid "IDS_UNLOCK_ADDITIONAL_SKILL_SET_BUTTON_LABEL"
@@ -168583,15 +169773,6 @@ msgstr "「戦闘任務と進捗」画面へ"
 msgid "IDS_WT_PROGRESS_TOOLTIP_STATUS_WARNING"
 msgstr "戦闘に出撃するには起動キーが不足しています"
 
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_CLAIM_REWARDS"
-msgstr "「褒賞を取得」をクリックして褒賞を取得してください"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_STATUS_NOT_CLAIMED"
-msgstr "以下の 2 つの褒賞から 1 つを選択していただきます"
-
-msgid "IDS_WT_REWARDS_CONTAINER_TOOLTIP_TITLE"
-msgstr "褒賞選択"
-
 msgid "IDS_WT_TAGS_BOTOMANCER_CAN_SUMMON_AUTOMATONS"
 msgstr "あなたのために戦い、艦艇にボーナスを与える自動人形を召喚できます"
 
@@ -168748,9 +169929,6 @@ msgstr "艦艇の設定を変更することができます"
 msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE"
 msgstr "チームが全滅、オブザーバー・モードに切り替わりました。"
 
-msgid "IDS_YOU_MOVED_INTO_SPECTATORS_MODE_KEY_BATTLE"
-msgstr "戦闘終了。オブザーバー・モードに切り替えました。"
-
 msgid "IDS_YOU_SENT_TOO_MANY_INVITES"
 msgstr "招待の送信数が多すぎます。"
 
@@ -168777,6 +169955,9 @@ msgstr "Yuriy Vorobyev"
 
 msgid "IDS_YU_CHENG"
 msgstr "Yu Cheng"
+
+msgid "IDS_ZARREN_ANIME"
+msgstr "ザレン"
 
 msgid "IDS_ZERO_CONSUMABLES_INFO"
 msgstr "消耗品の数はアップグレードまたは艦長のスキルによって減少しました"
@@ -169316,10 +170497,6 @@ msgid "IDS_PL_RANK_STARS"
 msgid_plural "IDS_PL_RANK_STARS"
 msgstr[0] "%s スター"
 
-msgid "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgid_plural "IDS_PL_RENT_STATUS_TIME_LEFT"
-msgstr[0] "レンタル終了まで: %(_days)d 日"
-
 msgid "IDS_PL_REWARD"
 msgid_plural "IDS_PL_REWARD"
 msgstr[0] "<body>およびあと <h3>%(rewardCount)s</h3> 個の褒賞</body>"
@@ -169364,6 +170541,10 @@ msgid "IDS_PL_SLOTS"
 msgid_plural "IDS_PL_SLOTS"
 msgstr[0] "スロット"
 
+msgid "IDS_PL_SLOTS_QUOTES"
+msgid_plural "IDS_PL_SLOTS_QUOTES"
+msgstr[0] "空きスロット"
+
 msgid "IDS_PL_SQUADRONS"
 msgid_plural "IDS_PL_SQUADRONS"
 msgstr[0] "中隊"
@@ -169383,6 +170564,14 @@ msgstr[0] "名鑑章を %(count)s 個"
 msgid "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgid_plural "IDS_PL_SSE_CONDITIONS_BATTLE_ACHIEVEMENTS_ANY"
 msgstr[0] "実績を %(count)s 個取得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_DEFAULT"
+msgstr[0] "戦闘で %(count)s 個のエコノミーボーナスを使用する"
+
+msgid "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_CAMOBOOST_USED_RARITIES"
+msgstr[0] "戦闘で %(count)s 個の %(rarities)s エコノミーボーナスを使用する"
 
 msgid "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
 msgid_plural "IDS_PL_SSE_CONDITIONS_COMPLETE_CHAIN"
@@ -169416,9 +170605,105 @@ msgid "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CAMPAIGN_TASK_COMPLETED"
 msgstr[0] "いずれかの任務群で %(count)s つの任務を完了してください"
 
-msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN"
-msgstr[0] "%(count)s 個のコンテナを開封完了"
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "リストから任意の艦長を %(count)s 人獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_CONCRETE_SINGLE"
+msgstr[0] "艦長を %(count)s 人獲得する:"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_DEFAULT"
+msgstr[0] "任意の艦長を %(count)s 人獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_CREW_RECEIVED_RARITIES"
+msgstr[0] "%(rarities)s 艦長を %(count)s 人獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_DEFAULT"
+msgstr[0] "デカールを %(count)s 枚獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_DECAL_RECEIVED_RARITIES"
+msgstr[0] "%(rarities)sデカールを %(count)s 枚獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_DEFAULT"
+msgstr[0] "いずれかのエコノミーボーナスを %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_ECOBOOST_RECEIVED_RARITIES"
+msgstr[0] "%(rarities)sエコノミーボーナスを %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_MULTI"
+msgstr[0] "リストからコンテナを %(count)s 個開封する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_CONCRETE_SINGLE"
+msgstr[0] "コンテナを %(count)s 個開封する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_DEFAULT"
+msgstr[0] "いずれかのコンテナを %(count)s 個開封する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_LOOTBOX_OPEN_PREMIUM"
+msgstr[0] "プレミアムコンテナを %(count)s 個開封する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_DEFAULT"
+msgstr[0] "いずれかのアップグレードを %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_MODERNIZATION_RECEIVED_RARITIES"
+msgstr[0] "%(rarities)sアップグレードを %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_DEFAULT"
+msgstr[0] "いずれかの永久迷彩を %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_PERMOFLAGE_RECEIVED_RARITIES"
+msgstr[0] "永久迷彩を %(count)s 個獲得する (希少性: %(rarities)s)"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_CONCRETE_MULTI"
+msgstr[0] "リストから艦艇を %(count)s 隻研究する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_DEFAULT"
+msgstr[0] "艦艇を %(count)s 隻研究する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_EXPLORED_FILTERED"
+msgstr[0] "%(count)s 隻の %(level)s %(nation)s%(shipClass)sを研究する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_CONCRETE_MULTI"
+msgstr[0] "リストから任意の艦艇を %(count)s 隻獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_DEFAULT"
+msgstr[0] "特別またはプレミアムの艦艇を %(count)s 隻獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SHIP_RECEIVED_FILTERED"
+msgstr[0] "%(nation)s%(level)sの特別またはプレミアム%(shipClass)sを %(count)s 隻獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_DEFAULT"
+msgstr[0] "いずれかの信号旗を %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SIGNALS_RECEIVED_RARITIES"
+msgstr[0] "%(rarities)s信号旗を %(count)s 個獲得する"
+
+msgid "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgid_plural "IDS_PL_SSE_CONDITIONS_IS_SLOT_RECEIVED"
+msgstr[0] "空きスロットを %(count)s 個獲得する"
 
 msgid "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
 msgid_plural "IDS_PL_SSE_CONDITIONS_IS_TASK_COMPLETED"
@@ -169439,6 +170724,14 @@ msgstr[0] "モジュール"
 msgid "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgid_plural "IDS_PL_SSE_CONDITIONS_PVE_SECONDARY_TASKS"
 msgstr[0] "副任務を %(count)s 件達成する"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_DEFAULT"
+msgstr[0] "戦闘でいずれかの信号旗を %(count)s 個使用する"
+
+msgid "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgid_plural "IDS_PL_SSE_CONDITIONS_SIGNALS_USED_RARITIES"
+msgstr[0] "戦闘で%(rarities)s信号旗を %(count)s 個使用する"
 
 msgid "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_SPOT_PLANES"
@@ -169471,6 +170764,66 @@ msgstr[0] "チーム内最多 EXP を %(count)s 回達成する"
 msgid "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgid_plural "IDS_PL_SSE_CONDITIONS_WIN_IN_BATTLES"
 msgstr[0] "%(count)s 戦勝利する"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_FEM_INANIM"
+msgstr[0] "標準の"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_ANIM"
+msgstr[0] "標準の"
+
+msgid "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_COMMON_ACC_MAS_INANIM"
+msgstr[0] "標準の"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_FEM_INANIM"
+msgstr[0] "精鋭の"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_ANIM"
+msgstr[0] "精鋭の"
+
+msgid "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_ELITE_ACC_MAS_INANIM"
+msgstr[0] "精鋭の"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_FEM_INANIM"
+msgstr[0] "伝説の"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_ANIM"
+msgstr[0] "伝説の"
+
+msgid "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_LEGENDARY_ACC_MAS_INANIM"
+msgstr[0] "伝説の"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_FEM_INANIM"
+msgstr[0] "希少な"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_ANIM"
+msgstr[0] "希少な"
+
+msgid "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_RARE_ACC_MAS_INANIM"
+msgstr[0] "希少な"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_FEM_INANIM"
+msgstr[0] "特別な"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_ANIM"
+msgstr[0] "特別な"
+
+msgid "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgid_plural "IDS_PL_SSE_RARITY_UNCOMMON_ACC_MAS_INANIM"
+msgstr[0] "特別な"
 
 msgid "IDS_PL_SUBMARINE_CLASS"
 msgid_plural "IDS_PL_SUBMARINE_CLASS"
